@@ -21,6 +21,7 @@ C_SRCS += \
 ../RTD/src/Clock_Ip_Specific.c \
 ../RTD/src/Det.c \
 ../RTD/src/Det_stub.c \
+../RTD/src/Gpio_Dio_Ip.c \
 ../RTD/src/IntCtrl_Ip.c \
 ../RTD/src/Lpuart_Uart_Ip.c \
 ../RTD/src/Lpuart_Uart_Ip_Irq.c \
@@ -30,6 +31,7 @@ C_SRCS += \
 ../RTD/src/OsIf_Timer_System.c \
 ../RTD/src/OsIf_Timer_System_Internal_Systick.c \
 ../RTD/src/Port_Ci_Port_Ip.c \
+../RTD/src/SchM_Dio.c \
 ../RTD/src/SchM_Mcu.c \
 ../RTD/src/SchM_Port.c \
 ../RTD/src/SchM_Uart.c 
@@ -52,6 +54,7 @@ OBJS += \
 ./RTD/src/Clock_Ip_Specific.o \
 ./RTD/src/Det.o \
 ./RTD/src/Det_stub.o \
+./RTD/src/Gpio_Dio_Ip.o \
 ./RTD/src/IntCtrl_Ip.o \
 ./RTD/src/Lpuart_Uart_Ip.o \
 ./RTD/src/Lpuart_Uart_Ip_Irq.o \
@@ -61,6 +64,7 @@ OBJS += \
 ./RTD/src/OsIf_Timer_System.o \
 ./RTD/src/OsIf_Timer_System_Internal_Systick.o \
 ./RTD/src/Port_Ci_Port_Ip.o \
+./RTD/src/SchM_Dio.o \
 ./RTD/src/SchM_Mcu.o \
 ./RTD/src/SchM_Port.o \
 ./RTD/src/SchM_Uart.o 
@@ -83,6 +87,7 @@ C_DEPS += \
 ./RTD/src/Clock_Ip_Specific.d \
 ./RTD/src/Det.d \
 ./RTD/src/Det_stub.d \
+./RTD/src/Gpio_Dio_Ip.d \
 ./RTD/src/IntCtrl_Ip.d \
 ./RTD/src/Lpuart_Uart_Ip.d \
 ./RTD/src/Lpuart_Uart_Ip_Irq.d \
@@ -92,6 +97,7 @@ C_DEPS += \
 ./RTD/src/OsIf_Timer_System.d \
 ./RTD/src/OsIf_Timer_System_Internal_Systick.d \
 ./RTD/src/Port_Ci_Port_Ip.d \
+./RTD/src/SchM_Dio.d \
 ./RTD/src/SchM_Mcu.d \
 ./RTD/src/SchM_Port.d \
 ./RTD/src/SchM_Uart.d 

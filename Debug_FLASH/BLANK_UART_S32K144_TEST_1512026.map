@@ -2000,6 +2000,67 @@ Discarded input sections
  .debug_macro   0x00000000       0x50 ./RTD/src/Det_stub.o
  .debug_macro   0x00000000       0x50 ./RTD/src/Det_stub.o
  .debug_macro   0x00000000       0x50 ./RTD/src/Det_stub.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .group         0x00000000        0xc ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000      0xa84 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x22 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x56 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x51 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000      0x103 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x6a ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000      0x1df ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x22 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000      0x16d ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x82 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000      0x97b ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x3a ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0xcc ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x6e ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x79 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x4c ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x94 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0xeb ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0xb8 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x52 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000      0x136 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x89 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x5f ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00000000       0x57 ./RTD/src/Gpio_Dio_Ip.o
  .group         0x00000000        0xc ./RTD/src/IntCtrl_Ip.o
  .group         0x00000000        0xc ./RTD/src/IntCtrl_Ip.o
  .group         0x00000000        0xc ./RTD/src/IntCtrl_Ip.o
@@ -2129,6 +2190,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x89 ./RTD/src/IntCtrl_Ip.o
  .debug_macro   0x00000000       0x5f ./RTD/src/IntCtrl_Ip.o
  .debug_macro   0x00000000       0x57 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00000000       0x34 ./RTD/src/IntCtrl_Ip.o
  .group         0x00000000        0xc ./RTD/src/Lpuart_Uart_Ip.o
  .group         0x00000000        0xc ./RTD/src/Lpuart_Uart_Ip.o
  .group         0x00000000        0xc ./RTD/src/Lpuart_Uart_Ip.o
@@ -2608,6 +2670,68 @@ Discarded input sections
  .debug_macro   0x00000000       0x34 ./RTD/src/Port_Ci_Port_Ip.o
  .debug_macro   0x00000000       0x50 ./RTD/src/Port_Ci_Port_Ip.o
  .debug_macro   0x00000000       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .group         0x00000000        0xc ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000      0xa84 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x22 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x56 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x51 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000      0x103 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x6a ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000      0x1df ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x22 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000      0x16d ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x82 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000      0x97b ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x3a ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0xcc ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x6e ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x4c ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x94 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0xeb ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0xb8 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x52 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x79 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000      0x130 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x89 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x5f ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x57 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x35 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x3a ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Dio.o
  .group         0x00000000        0xc ./RTD/src/SchM_Mcu.o
  .group         0x00000000        0xc ./RTD/src/SchM_Mcu.o
  .group         0x00000000        0xc ./RTD/src/SchM_Mcu.o
@@ -2668,6 +2792,8 @@ Discarded input sections
  .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Mcu.o
  .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Mcu.o
  .debug_macro   0x00000000       0x3a ./RTD/src/SchM_Mcu.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Mcu.o
+ .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Mcu.o
  .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Mcu.o
  .debug_macro   0x00000000       0x50 ./RTD/src/SchM_Mcu.o
  .group         0x00000000        0xc ./RTD/src/SchM_Port.o
@@ -3322,6 +3448,12 @@ Discarded input sections
  .group         0x00000000        0xc ./src/main.o
  .group         0x00000000        0xc ./src/main.o
  .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
  .debug_macro   0x00000000      0xa84 ./src/main.o
  .debug_macro   0x00000000      0x97b ./src/main.o
  .debug_macro   0x00000000       0x3a ./src/main.o
@@ -3428,6 +3560,11 @@ Discarded input sections
  .debug_macro   0x00000000       0x12 ./src/main.o
  .debug_macro   0x00000000       0x50 ./src/main.o
  .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x4d ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
+ .debug_macro   0x00000000       0x50 ./src/main.o
 
 Memory Configuration
 
@@ -3466,6 +3603,7 @@ LOAD ./RTD/src/Clock_Ip_Selector.o
 LOAD ./RTD/src/Clock_Ip_Specific.o
 LOAD ./RTD/src/Det.o
 LOAD ./RTD/src/Det_stub.o
+LOAD ./RTD/src/Gpio_Dio_Ip.o
 LOAD ./RTD/src/IntCtrl_Ip.o
 LOAD ./RTD/src/Lpuart_Uart_Ip.o
 LOAD ./RTD/src/Lpuart_Uart_Ip_Irq.o
@@ -3475,6 +3613,7 @@ LOAD ./RTD/src/OsIf_Timer.o
 LOAD ./RTD/src/OsIf_Timer_System.o
 LOAD ./RTD/src/OsIf_Timer_System_Internal_Systick.o
 LOAD ./RTD/src/Port_Ci_Port_Ip.o
+LOAD ./RTD/src/SchM_Dio.o
 LOAD ./RTD/src/SchM_Mcu.o
 LOAD ./RTD/src/SchM_Port.o
 LOAD ./RTD/src/SchM_Uart.o
@@ -3518,7 +3657,7 @@ END GROUP
  *(.flash_config)
  .flash_config  0x00000400       0x10 ./Project_Settings/Startup_Code/startup_cm4.o
 
-.flash          0x00000410     0x6068
+.flash          0x00000410     0x61bc
                 0x00000410                . = ALIGN (0x4)
  *(.startup)
  .startup       0x00000410       0xb8 ./Project_Settings/Startup_Code/startup_cm4.o
@@ -3535,476 +3674,494 @@ END GROUP
                 0x000004cc                SystemInit
                 0x00000554                . = ALIGN (0x4)
  *(.text.startup)
- .text.startup  0x00000554       0x64 ./src/main.o
+ .text.startup  0x00000554       0x8c ./src/main.o
                 0x00000554                main
-                0x000005b8                . = ALIGN (0x4)
+                0x000005e0                . = ALIGN (0x4)
  *(.text)
- .text          0x000005b8        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
- .text          0x000005b8       0x12 ./Project_Settings/Startup_Code/exceptions.o
-                0x000005b8                HardFault_Handler
-                0x000005ba                MemManage_Handler
-                0x000005bc                BusFault_Handler
-                0x000005be                UsageFault_Handler
-                0x000005c0                SVC_Handler
-                0x000005c2                DebugMon_Handler
-                0x000005c4                PendSV_Handler
-                0x000005c6                SysTick_Handler
-                0x000005c8                undefined_handler
- *fill*         0x000005ca        0x2 
- .text          0x000005cc       0x5c ./Project_Settings/Startup_Code/nvic.o
-                0x000005cc                NVIC_SetPriorityGrouping
-                0x000005e0                NVIC_EnableIRQ
-                0x000005f8                NVIC_DisableIRQ
-                0x00000614                NVIC_SetPriority
- .text          0x00000628       0x50 ./Project_Settings/Startup_Code/startup.o
-                0x00000628                init_data_bss
- .text          0x00000678        0x0 ./Project_Settings/Startup_Code/startup_cm4.o
- .text          0x00000678        0x8 ./Project_Settings/Startup_Code/system.o
-                0x00000678                startup_go_to_user_mode
-                0x0000067a                default_interrupt_routine
-                0x0000067c                Sys_GetCoreID
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Data.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Divider.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_DividerTrigger.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_ExtOsc.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_FracDiv.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Frequency.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Gate.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_IntOsc.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Irq.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Monitor.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Pll.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Selector.o
- .text          0x00000680        0x0 ./RTD/src/Clock_Ip_Specific.o
- .text          0x00000680        0x0 ./RTD/src/Det.o
- .text          0x00000680        0x0 ./RTD/src/Det_stub.o
- .text          0x00000680       0x14 ./RTD/src/IntCtrl_Ip.o
- .text          0x00000694       0x14 ./RTD/src/Lpuart_Uart_Ip.o
- .text          0x000006a8        0x0 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .text          0x000006a8        0x0 ./RTD/src/OsIf_Interrupts.o
- .text          0x000006a8        0x0 ./RTD/src/OsIf_Software_Semaphore.o
- .text          0x000006a8        0x0 ./RTD/src/OsIf_Timer.o
- .text          0x000006a8        0x0 ./RTD/src/OsIf_Timer_System.o
- .text          0x000006a8        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .text          0x000006a8       0x14 ./RTD/src/Port_Ci_Port_Ip.o
- .text          0x000006bc        0x6 ./RTD/src/SchM_Mcu.o
-                0x000006bc                Mcu_schm_read_msr
- .text          0x000006c2        0x6 ./RTD/src/SchM_Port.o
-                0x000006c2                Port_schm_read_msr
- .text          0x000006c8        0x6 ./RTD/src/SchM_Uart.o
-                0x000006c8                Uart_schm_read_msr
- .text          0x000006ce        0x0 ./board/Port_Ci_Port_Ip_Cfg.o
- .text          0x000006ce        0x0 ./generate/src/Clock_Ip_Cfg.o
- .text          0x000006ce        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
- .text          0x000006ce        0x0 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .text          0x000006ce        0x0 ./generate/src/OsIf_Cfg.o
- .text          0x000006ce       0x9c ./src/main.o
-                0x000006ce                User_Str_Cmp
-                0x000006ea                Send_Data
- .text          0x0000076a        0x0 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .text          0x000005e0        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
+ .text          0x000005e0       0x12 ./Project_Settings/Startup_Code/exceptions.o
+                0x000005e0                HardFault_Handler
+                0x000005e2                MemManage_Handler
+                0x000005e4                BusFault_Handler
+                0x000005e6                UsageFault_Handler
+                0x000005e8                SVC_Handler
+                0x000005ea                DebugMon_Handler
+                0x000005ec                PendSV_Handler
+                0x000005ee                SysTick_Handler
+                0x000005f0                undefined_handler
+ *fill*         0x000005f2        0x2 
+ .text          0x000005f4       0x5c ./Project_Settings/Startup_Code/nvic.o
+                0x000005f4                NVIC_SetPriorityGrouping
+                0x00000608                NVIC_EnableIRQ
+                0x00000620                NVIC_DisableIRQ
+                0x0000063c                NVIC_SetPriority
+ .text          0x00000650       0x50 ./Project_Settings/Startup_Code/startup.o
+                0x00000650                init_data_bss
+ .text          0x000006a0        0x0 ./Project_Settings/Startup_Code/startup_cm4.o
+ .text          0x000006a0        0x8 ./Project_Settings/Startup_Code/system.o
+                0x000006a0                startup_go_to_user_mode
+                0x000006a2                default_interrupt_routine
+                0x000006a4                Sys_GetCoreID
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Data.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Divider.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_DividerTrigger.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_ExtOsc.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_FracDiv.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Frequency.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Gate.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_IntOsc.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Irq.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Monitor.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Pll.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Selector.o
+ .text          0x000006a8        0x0 ./RTD/src/Clock_Ip_Specific.o
+ .text          0x000006a8        0x0 ./RTD/src/Det.o
+ .text          0x000006a8        0x0 ./RTD/src/Det_stub.o
+ .text          0x000006a8        0x0 ./RTD/src/Gpio_Dio_Ip.o
+ .text          0x000006a8       0x14 ./RTD/src/IntCtrl_Ip.o
+ .text          0x000006bc       0x14 ./RTD/src/Lpuart_Uart_Ip.o
+ .text          0x000006d0        0x0 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .text          0x000006d0        0x0 ./RTD/src/OsIf_Interrupts.o
+ .text          0x000006d0        0x0 ./RTD/src/OsIf_Software_Semaphore.o
+ .text          0x000006d0        0x0 ./RTD/src/OsIf_Timer.o
+ .text          0x000006d0        0x0 ./RTD/src/OsIf_Timer_System.o
+ .text          0x000006d0        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .text          0x000006d0       0x14 ./RTD/src/Port_Ci_Port_Ip.o
+ .text          0x000006e4        0x6 ./RTD/src/SchM_Dio.o
+                0x000006e4                Dio_schm_read_msr
+ .text          0x000006ea        0x6 ./RTD/src/SchM_Mcu.o
+                0x000006ea                Mcu_schm_read_msr
+ .text          0x000006f0        0x6 ./RTD/src/SchM_Port.o
+                0x000006f0                Port_schm_read_msr
+ .text          0x000006f6        0x6 ./RTD/src/SchM_Uart.o
+                0x000006f6                Uart_schm_read_msr
+ .text          0x000006fc        0x0 ./board/Port_Ci_Port_Ip_Cfg.o
+ .text          0x000006fc        0x0 ./generate/src/Clock_Ip_Cfg.o
+ .text          0x000006fc        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
+ .text          0x000006fc        0x0 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .text          0x000006fc        0x0 ./generate/src/OsIf_Cfg.o
+ .text          0x000006fc       0xae ./src/main.o
+                0x000006fc                User_Str_Cmp
+                0x00000718                Send_Data
+                0x00000798                delay
+ .text          0x000007aa        0x0 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
  *(.text*)
- .text.memset   0x0000076a       0x10 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
-                0x0000076a                memset
-                0x0000077c                . = ALIGN (0x4)
- *fill*         0x0000077a        0x2 
+ .text.memset   0x000007aa       0x10 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+                0x000007aa                memset
+                0x000007bc                . = ALIGN (0x4)
+ *fill*         0x000007ba        0x2 
  *(.mcal_text)
- .mcal_text     0x0000077c      0x888 ./RTD/src/Clock_Ip.o
-                0x0000077e                Clock_Ip_InitClock
-                0x00000d54                Clock_Ip_GetPllStatus
-                0x00000df8                Clock_Ip_DistributePll
-                0x00000eec                Clock_Ip_Init
-                0x00000f10                Clock_Ip_DisableClockMonitor
-                0x00000f34                Clock_Ip_InstallNotificationsCallback
-                0x00000f40                Clock_Ip_DisableModuleClock
-                0x00000f68                Clock_Ip_EnableModuleClock
-                0x00000f90                Clock_Ip_PowerNotifications
-                0x00000fbc                Clock_Ip_ReportClockErrors
-                0x00000fc8                Clock_Ip_StartTimeout
-                0x00000fe8                Clock_Ip_TimeoutExpired
- .mcal_text     0x00001004      0x230 ./RTD/src/Clock_Ip_Divider.o
-                0x00001006                Clock_Ip_SetScgAsyncDiv1_TrustedCall
-                0x0000103c                Clock_Ip_SetScgAsyncDiv2_TrustedCall
-                0x00001074                Clock_Ip_SetScgRunDivcore_TrustedCall
-                0x00001094                Clock_Ip_SetScgRunDivbus_TrustedCall
-                0x000010b4                Clock_Ip_SetScgRunDivslow_TrustedCall
-                0x000010d4                Clock_Ip_SetScgVlprDivcore_TrustedCall
-                0x000010f4                Clock_Ip_SetScgVlprDivbus_TrustedCall
-                0x00001114                Clock_Ip_SetScgVlprDivslow_TrustedCall
-                0x00001134                Clock_Ip_SetScgHsrunDivcore_TrustedCall
-                0x00001154                Clock_Ip_SetScgHsrunDivbus_TrustedCall
-                0x00001174                Clock_Ip_SetScgHsrunDivslow_TrustedCall
-                0x00001194                Clock_Ip_SetSimClkoutDiv_TrustedCall
-                0x000011b8                Clock_Ip_SetPccPcdDivFrac_TrustedCall
-                0x000011fc                Clock_Ip_SetSimTraceDivMul_TrustedCall
- .mcal_text     0x00001234        0x2 ./RTD/src/Clock_Ip_DividerTrigger.o
- *fill*         0x00001236        0x2 
- .mcal_text     0x00001238      0x1a0 ./RTD/src/Clock_Ip_ExtOsc.o
-                0x00001284                Clock_Ip_ResetSOSC_TrustedCall
-                0x00001304                Clock_Ip_SetSOSC_TrustedCall
-                0x000013b4                Clock_Ip_EnableSOSC_TrustedCall
- .mcal_text     0x000013d8        0x6 ./RTD/src/Clock_Ip_FracDiv.o
- .mcal_text     0x000013de        0x2 ./RTD/src/Clock_Ip_Frequency.o
-                0x000013de                Clock_Ip_SetExternalSignalFrequency
- .mcal_text     0x000013e0      0x17c ./RTD/src/Clock_Ip_Gate.o
-                0x000013e4                Clock_Ip_ClockSetPccCgcEnable_TrustedCall
-                0x00001430                Clock_Ip_ClockSetSimClkoutEnable_TrustedCall
-                0x00001468                Clock_Ip_ClockSetSimLPO32KEnable_TrustedCall
-                0x000014a0                Clock_Ip_ClockSetSimLPO1KEnable_TrustedCall
-                0x000014d4                Clock_Ip_ClockSetSimGate_TrustedCall
-                0x00001520                Clock_Ip_ClockSetSimTraceEnable_TrustedCall
- .mcal_text     0x0000155c      0x538 ./RTD/src/Clock_Ip_IntOsc.o
-                0x000015f8                Clock_Ip_SetSirc_TrustedCall
-                0x000016e8                Clock_Ip_EnableSirc_TrustedCall
-                0x00001748                Clock_Ip_DisableSirc_TrustedCall
-                0x000017ac                Clock_Ip_SetSircVlp_TrustedCall
-                0x000017e8                Clock_Ip_EnableSircVlp_TrustedCall
-                0x0000180c                Clock_Ip_DisableSircVlp_TrustedCall
-                0x00001824                Clock_Ip_SetSircStop_TrustedCall
-                0x00001860                Clock_Ip_EnableSircStop_TrustedCall
-                0x00001884                Clock_Ip_DisableSircStop_TrustedCall
-                0x0000189c                Clock_Ip_SetFirc_TrustedCall
-                0x000019d4                Clock_Ip_EnableFirc_TrustedCall
-                0x00001a30                Clock_Ip_DisableFirc_TrustedCall
- .mcal_text     0x00001a94        0x6 ./RTD/src/Clock_Ip_Monitor.o
- *fill*         0x00001a9a        0x2 
- .mcal_text     0x00001a9c      0x1d4 ./RTD/src/Clock_Ip_Pll.o
-                0x00001af4                Clock_Ip_ResetSpll_TrustedCall
-                0x00001b90                Clock_Ip_SetSpll_TrustedCall
-                0x00001be8                Clock_Ip_DisableSpll_TrustedCall
-                0x00001c4c                Clock_Ip_EnableSpll_TrustedCall
- .mcal_text     0x00001c70        0x2 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- *fill*         0x00001c72        0x2 
- .mcal_text     0x00001c74      0x4ec ./RTD/src/Clock_Ip_Selector.o
-                0x00001c76                Clock_Ip_ResetScgRunSel_TrustedCall
-                0x00001d04                Clock_Ip_SetScgRunSel_TrustedCall
-                0x00001d98                Clock_Ip_SetScgVlprSel_TrustedCall
-                0x00001dc4                Clock_Ip_ResetScgHsrunSel_TrustedCall
-                0x00001e50                Clock_Ip_SetScgHsrunSel_TrustedCall
-                0x00001ee4                Clock_Ip_ResetSimRtcSel_TrustedCall
-                0x00001f08                Clock_Ip_SetSimRtcSel_TrustedCall
-                0x00001f30                Clock_Ip_ResetSimLpoSel_TrustedCall
-                0x00001f54                Clock_Ip_SetSimLpoSel_TrustedCall
-                0x00001f7c                Clock_Ip_ResetScgClkoutSel_TrustedCall
-                0x00001fa0                Clock_Ip_SetScgClkoutSel_TrustedCall
-                0x00001fc8                Clock_Ip_ResetSimFtmoptSel_TrustedCall
-                0x00002010                Clock_Ip_SetSimFtmoptSel_TrustedCall
-                0x00002058                Clock_Ip_ResetSimClkoutSel_TrustedCall
-                0x00002070                Clock_Ip_SetSimClkoutSel_TrustedCall
-                0x00002098                Clock_Ip_ResetPccPcsSelect_TrustedCall
-                0x000020cc                Clock_Ip_SetPccPcsSelect_TrustedCall
-                0x0000210c                Clock_Ip_ResetSimTraceSel_TrustedCall
-                0x00002134                Clock_Ip_SetSimTraceSel_TrustedCall
- .mcal_text     0x00002160      0x7a4 ./RTD/src/Clock_Ip_Specific.o
-                0x00002344                SetFircToResetValue_TrustedCall
-                0x00002360                SetSimLpoclksRegister_TrustedCall
-                0x000023d4                Clock_Ip_ClockPowerNotifications
-                0x00002598                Clock_Ip_Command
- .mcal_text     0x00002904      0x508 ./RTD/src/Det.o
-                0x00002904                Det_Start
-                0x00002906                Det_InitDataNode
-                0x0000298e                Det_LinkNodeToHead
-                0x000029be                Det_DelAllNodesSameId
-                0x00002abc                Det_FreeNodesInLinkedList
-                0x00002af2                Det_Init
-                0x00002cf8                Det_ReportError
-                0x00002d54                Det_ReportRuntimeError
-                0x00002db0                Det_ReportTransientFault
- .mcal_text     0x00002e0c      0x1c8 ./RTD/src/Det_stub.o
-                0x00002e0c                Det_TestLastReportError
-                0x00002e58                Det_TestLastReportRuntimeError
-                0x00002ea4                Det_TestLastReportTransientFault
-                0x00002ef0                Det_TestNoError
-                0x00002f3c                Det_TestNoRuntimeError
-                0x00002f88                Det_TestNoTransientFault
- .mcal_text     0x00002fd4      0x26c ./RTD/src/IntCtrl_Ip.o
-                0x00002fd4                IntCtrl_Ip_InstallHandlerPrivileged
-                0x0000300c                IntCtrl_Ip_EnableIrqPrivileged
-                0x0000303c                IntCtrl_Ip_DisableIrqPrivileged
-                0x00003070                IntCtrl_Ip_SetPriorityPrivileged
-                0x000030a8                IntCtrl_Ip_GetPriorityPrivileged
-                0x000030d0                IntCtrl_Ip_ClearPendingPrivileged
-                0x00003104                IntCtrl_Ip_SetPendingPrivileged
-                0x00003138                IntCtrl_Ip_GetPendingPrivileged
-                0x0000316c                IntCtrl_Ip_GetActivePrivileged
-                0x000031a0                IntCtrl_Ip_Init
-                0x00003208                IntCtrl_Ip_InstallHandler
-                0x0000320c                IntCtrl_Ip_EnableIrq
-                0x00003210                IntCtrl_Ip_DisableIrq
-                0x00003214                IntCtrl_Ip_SetPriority
-                0x00003218                IntCtrl_Ip_GetPriority
-                0x0000321c                IntCtrl_Ip_ClearPending
-                0x00003220                IntCtrl_Ip_SetPending
-                0x00003224                IntCtrl_Ip_GetPending
-                0x00003232                IntCtrl_Ip_GetActive
- .mcal_text     0x00003240      0xdf0 ./RTD/src/Lpuart_Uart_Ip.o
-                0x0000349c                Lpuart_Uart_Ip_Init
-                0x000035ec                Lpuart_Uart_Ip_Deinit
-                0x0000366c                Lpuart_Uart_Ip_SyncSend
-                0x00003770                Lpuart_Uart_Ip_AsyncSend
-                0x00003830                Lpuart_Uart_Ip_GetTransmitStatus
-                0x00003898                Lpuart_Uart_Ip_AbortSendingData
-                0x00003900                Lpuart_Uart_Ip_SyncReceive
-                0x00003aa4                Lpuart_Uart_Ip_AsyncReceive
-                0x00003b9c                Lpuart_Uart_Ip_GetReceiveStatus
-                0x00003c04                Lpuart_Uart_Ip_AbortReceivingData
-                0x00003c80                Lpuart_Uart_Ip_SetBaudRate
-                0x00003d7c                Lpuart_Uart_Ip_GetBaudRate
-                0x00003da8                Lpuart_Uart_Ip_SetTxBuffer
-                0x00003ddc                Lpuart_Uart_Ip_SetRxBuffer
-                0x00003e10                Lpuart_Uart_Ip_IrqHandler
- .mcal_text     0x00004030        0xe ./RTD/src/Lpuart_Uart_Ip_Irq.o
-                0x00004030                LPUART_UART_IP_0_IRQHandler
- .mcal_text     0x0000403e       0x1e ./RTD/src/OsIf_Timer.o
-                0x0000403e                OsIf_Init
-                0x00004046                OsIf_GetCounter
-                0x0000404a                OsIf_GetElapsed
-                0x00004052                OsIf_SetTimerFrequency
-                0x00004054                OsIf_MicrosToTicks
- .mcal_text     0x0000405c       0x4a ./RTD/src/OsIf_Timer_System_Internal_Systick.o
-                0x0000405c                OsIf_Timer_System_Internal_Init
-                0x00004072                OsIf_Timer_System_Internal_GetCounter
-                0x0000407e                OsIf_Timer_System_Internal_GetElapsed
- *fill*         0x000040a6        0x2 
- .mcal_text     0x000040a8      0x2ec ./RTD/src/Port_Ci_Port_Ip.o
-                0x000040a8                Port_Ci_Port_Ip_ConfigureInterleave
-                0x0000413c                Port_Ci_Port_Ip_Init
-                0x0000429c                Port_Ci_Port_Ip_SetMuxModeSel
-                0x000042e6                Port_Ci_Port_Ip_EnableDigitalFilter
-                0x00004314                Port_Ci_Port_Ip_DisableDigitalFilter
-                0x00004344                Port_Ci_Port_Ip_ConfigDigitalFilter
-                0x0000436c                Port_Ci_Port_Ip_SetGlobalPinControl
- .mcal_text     0x00004394      0x12c ./RTD/src/SchM_Mcu.o
-                0x00004394                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_00
-                0x000043c8                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_00
-                0x000043f8                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_01
-                0x0000442c                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_01
-                0x0000445c                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_02
-                0x00004490                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_02
- .mcal_text     0x000044c0      0xaf0 ./RTD/src/SchM_Port.o
-                0x000044c0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_00
-                0x000044f4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_00
-                0x00004524                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_01
-                0x00004558                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_01
-                0x00004588                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_02
-                0x000045bc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_02
-                0x000045ec                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_03
-                0x00004620                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_03
-                0x00004650                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_04
-                0x00004684                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_04
-                0x000046b4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_05
-                0x000046e8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_05
-                0x00004718                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_06
-                0x0000474c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_06
-                0x0000477c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_07
-                0x000047b0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_07
-                0x000047e0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_08
-                0x00004814                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_08
-                0x00004844                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_09
-                0x00004878                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_09
-                0x000048a8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_10
-                0x000048dc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_10
-                0x0000490c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_11
-                0x00004940                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_11
-                0x00004970                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_12
-                0x000049a4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_12
-                0x000049d4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_13
-                0x00004a08                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_13
-                0x00004a38                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_14
-                0x00004a6c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_14
-                0x00004a9c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_15
-                0x00004ad0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_15
-                0x00004b00                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_16
-                0x00004b34                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_16
-                0x00004b64                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_17
-                0x00004b98                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_17
-                0x00004bc8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_18
-                0x00004bfc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_18
-                0x00004c2c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_19
-                0x00004c60                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_19
-                0x00004c90                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_20
-                0x00004cc4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_20
-                0x00004cf4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_21
-                0x00004d28                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_21
-                0x00004d58                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_22
-                0x00004d8c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_22
-                0x00004dbc                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_23
-                0x00004df0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_23
-                0x00004e20                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_24
-                0x00004e54                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_24
-                0x00004e84                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_25
-                0x00004eb8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_25
-                0x00004ee8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_26
-                0x00004f1c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_26
-                0x00004f4c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_27
-                0x00004f80                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_27
- .mcal_text     0x00004fb0      0x898 ./RTD/src/SchM_Uart.o
-                0x00004fb0                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_00
-                0x00004fe4                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_00
-                0x00005014                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_01
-                0x00005048                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_01
-                0x00005078                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_02
-                0x000050ac                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_02
-                0x000050dc                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_03
-                0x00005110                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_03
-                0x00005140                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_04
-                0x00005174                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_04
-                0x000051a4                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_05
-                0x000051d8                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_05
-                0x00005208                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_06
-                0x0000523c                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_06
-                0x0000526c                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_07
-                0x000052a0                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_07
-                0x000052d0                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_08
-                0x00005304                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_08
-                0x00005334                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_09
-                0x00005368                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_09
-                0x00005398                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_10
-                0x000053cc                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_10
-                0x000053fc                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_11
-                0x00005430                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_11
-                0x00005460                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_12
-                0x00005494                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_12
-                0x000054c4                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_13
-                0x000054f8                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_13
-                0x00005528                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_14
-                0x0000555c                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_14
-                0x0000558c                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_15
-                0x000055c0                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_15
-                0x000055f0                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_16
-                0x00005624                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_16
-                0x00005654                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_17
-                0x00005688                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_17
-                0x000056b8                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_18
-                0x000056ec                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_18
-                0x0000571c                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_19
-                0x00005750                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_19
-                0x00005780                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_20
-                0x000057b4                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_20
-                0x000057e4                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_21
-                0x00005818                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_21
-                0x00005848                . = ALIGN (0x4)
-                0x00005848                acfls_code_rom_start = .
-                0x00005848                . = ALIGN (0x4)
+ .mcal_text     0x000007bc      0x888 ./RTD/src/Clock_Ip.o
+                0x000007be                Clock_Ip_InitClock
+                0x00000d94                Clock_Ip_GetPllStatus
+                0x00000e38                Clock_Ip_DistributePll
+                0x00000f2c                Clock_Ip_Init
+                0x00000f50                Clock_Ip_DisableClockMonitor
+                0x00000f74                Clock_Ip_InstallNotificationsCallback
+                0x00000f80                Clock_Ip_DisableModuleClock
+                0x00000fa8                Clock_Ip_EnableModuleClock
+                0x00000fd0                Clock_Ip_PowerNotifications
+                0x00000ffc                Clock_Ip_ReportClockErrors
+                0x00001008                Clock_Ip_StartTimeout
+                0x00001028                Clock_Ip_TimeoutExpired
+ .mcal_text     0x00001044      0x230 ./RTD/src/Clock_Ip_Divider.o
+                0x00001046                Clock_Ip_SetScgAsyncDiv1_TrustedCall
+                0x0000107c                Clock_Ip_SetScgAsyncDiv2_TrustedCall
+                0x000010b4                Clock_Ip_SetScgRunDivcore_TrustedCall
+                0x000010d4                Clock_Ip_SetScgRunDivbus_TrustedCall
+                0x000010f4                Clock_Ip_SetScgRunDivslow_TrustedCall
+                0x00001114                Clock_Ip_SetScgVlprDivcore_TrustedCall
+                0x00001134                Clock_Ip_SetScgVlprDivbus_TrustedCall
+                0x00001154                Clock_Ip_SetScgVlprDivslow_TrustedCall
+                0x00001174                Clock_Ip_SetScgHsrunDivcore_TrustedCall
+                0x00001194                Clock_Ip_SetScgHsrunDivbus_TrustedCall
+                0x000011b4                Clock_Ip_SetScgHsrunDivslow_TrustedCall
+                0x000011d4                Clock_Ip_SetSimClkoutDiv_TrustedCall
+                0x000011f8                Clock_Ip_SetPccPcdDivFrac_TrustedCall
+                0x0000123c                Clock_Ip_SetSimTraceDivMul_TrustedCall
+ .mcal_text     0x00001274        0x2 ./RTD/src/Clock_Ip_DividerTrigger.o
+ *fill*         0x00001276        0x2 
+ .mcal_text     0x00001278      0x1a0 ./RTD/src/Clock_Ip_ExtOsc.o
+                0x000012c4                Clock_Ip_ResetSOSC_TrustedCall
+                0x00001344                Clock_Ip_SetSOSC_TrustedCall
+                0x000013f4                Clock_Ip_EnableSOSC_TrustedCall
+ .mcal_text     0x00001418        0x6 ./RTD/src/Clock_Ip_FracDiv.o
+ .mcal_text     0x0000141e        0x2 ./RTD/src/Clock_Ip_Frequency.o
+                0x0000141e                Clock_Ip_SetExternalSignalFrequency
+ .mcal_text     0x00001420      0x17c ./RTD/src/Clock_Ip_Gate.o
+                0x00001424                Clock_Ip_ClockSetPccCgcEnable_TrustedCall
+                0x00001470                Clock_Ip_ClockSetSimClkoutEnable_TrustedCall
+                0x000014a8                Clock_Ip_ClockSetSimLPO32KEnable_TrustedCall
+                0x000014e0                Clock_Ip_ClockSetSimLPO1KEnable_TrustedCall
+                0x00001514                Clock_Ip_ClockSetSimGate_TrustedCall
+                0x00001560                Clock_Ip_ClockSetSimTraceEnable_TrustedCall
+ .mcal_text     0x0000159c      0x538 ./RTD/src/Clock_Ip_IntOsc.o
+                0x00001638                Clock_Ip_SetSirc_TrustedCall
+                0x00001728                Clock_Ip_EnableSirc_TrustedCall
+                0x00001788                Clock_Ip_DisableSirc_TrustedCall
+                0x000017ec                Clock_Ip_SetSircVlp_TrustedCall
+                0x00001828                Clock_Ip_EnableSircVlp_TrustedCall
+                0x0000184c                Clock_Ip_DisableSircVlp_TrustedCall
+                0x00001864                Clock_Ip_SetSircStop_TrustedCall
+                0x000018a0                Clock_Ip_EnableSircStop_TrustedCall
+                0x000018c4                Clock_Ip_DisableSircStop_TrustedCall
+                0x000018dc                Clock_Ip_SetFirc_TrustedCall
+                0x00001a14                Clock_Ip_EnableFirc_TrustedCall
+                0x00001a70                Clock_Ip_DisableFirc_TrustedCall
+ .mcal_text     0x00001ad4        0x6 ./RTD/src/Clock_Ip_Monitor.o
+ *fill*         0x00001ada        0x2 
+ .mcal_text     0x00001adc      0x1d4 ./RTD/src/Clock_Ip_Pll.o
+                0x00001b34                Clock_Ip_ResetSpll_TrustedCall
+                0x00001bd0                Clock_Ip_SetSpll_TrustedCall
+                0x00001c28                Clock_Ip_DisableSpll_TrustedCall
+                0x00001c8c                Clock_Ip_EnableSpll_TrustedCall
+ .mcal_text     0x00001cb0        0x2 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ *fill*         0x00001cb2        0x2 
+ .mcal_text     0x00001cb4      0x4ec ./RTD/src/Clock_Ip_Selector.o
+                0x00001cb6                Clock_Ip_ResetScgRunSel_TrustedCall
+                0x00001d44                Clock_Ip_SetScgRunSel_TrustedCall
+                0x00001dd8                Clock_Ip_SetScgVlprSel_TrustedCall
+                0x00001e04                Clock_Ip_ResetScgHsrunSel_TrustedCall
+                0x00001e90                Clock_Ip_SetScgHsrunSel_TrustedCall
+                0x00001f24                Clock_Ip_ResetSimRtcSel_TrustedCall
+                0x00001f48                Clock_Ip_SetSimRtcSel_TrustedCall
+                0x00001f70                Clock_Ip_ResetSimLpoSel_TrustedCall
+                0x00001f94                Clock_Ip_SetSimLpoSel_TrustedCall
+                0x00001fbc                Clock_Ip_ResetScgClkoutSel_TrustedCall
+                0x00001fe0                Clock_Ip_SetScgClkoutSel_TrustedCall
+                0x00002008                Clock_Ip_ResetSimFtmoptSel_TrustedCall
+                0x00002050                Clock_Ip_SetSimFtmoptSel_TrustedCall
+                0x00002098                Clock_Ip_ResetSimClkoutSel_TrustedCall
+                0x000020b0                Clock_Ip_SetSimClkoutSel_TrustedCall
+                0x000020d8                Clock_Ip_ResetPccPcsSelect_TrustedCall
+                0x0000210c                Clock_Ip_SetPccPcsSelect_TrustedCall
+                0x0000214c                Clock_Ip_ResetSimTraceSel_TrustedCall
+                0x00002174                Clock_Ip_SetSimTraceSel_TrustedCall
+ .mcal_text     0x000021a0      0x7a4 ./RTD/src/Clock_Ip_Specific.o
+                0x00002384                SetFircToResetValue_TrustedCall
+                0x000023a0                SetSimLpoclksRegister_TrustedCall
+                0x00002414                Clock_Ip_ClockPowerNotifications
+                0x000025d8                Clock_Ip_Command
+ .mcal_text     0x00002944      0x508 ./RTD/src/Det.o
+                0x00002944                Det_Start
+                0x00002946                Det_InitDataNode
+                0x000029ce                Det_LinkNodeToHead
+                0x000029fe                Det_DelAllNodesSameId
+                0x00002afc                Det_FreeNodesInLinkedList
+                0x00002b32                Det_Init
+                0x00002d38                Det_ReportError
+                0x00002d94                Det_ReportRuntimeError
+                0x00002df0                Det_ReportTransientFault
+ .mcal_text     0x00002e4c      0x1c8 ./RTD/src/Det_stub.o
+                0x00002e4c                Det_TestLastReportError
+                0x00002e98                Det_TestLastReportRuntimeError
+                0x00002ee4                Det_TestLastReportTransientFault
+                0x00002f30                Det_TestNoError
+                0x00002f7c                Det_TestNoRuntimeError
+                0x00002fc8                Det_TestNoTransientFault
+ .mcal_text     0x00003014       0x4c ./RTD/src/Gpio_Dio_Ip.o
+                0x00003014                Gpio_Dio_Ip_WritePin
+                0x00003038                Gpio_Dio_Ip_WritePins
+                0x0000303c                Gpio_Dio_Ip_GetPinsOutput
+                0x00003040                Gpio_Dio_Ip_SetPins
+                0x00003044                Gpio_Dio_Ip_ClearPins
+                0x00003048                Gpio_Dio_Ip_TogglePins
+                0x0000304c                Gpio_Dio_Ip_ReadPins
+                0x00003050                Gpio_Dio_Ip_ReadPin
+ .mcal_text     0x00003060      0x26c ./RTD/src/IntCtrl_Ip.o
+                0x00003060                IntCtrl_Ip_InstallHandlerPrivileged
+                0x00003098                IntCtrl_Ip_EnableIrqPrivileged
+                0x000030c8                IntCtrl_Ip_DisableIrqPrivileged
+                0x000030fc                IntCtrl_Ip_SetPriorityPrivileged
+                0x00003134                IntCtrl_Ip_GetPriorityPrivileged
+                0x0000315c                IntCtrl_Ip_ClearPendingPrivileged
+                0x00003190                IntCtrl_Ip_SetPendingPrivileged
+                0x000031c4                IntCtrl_Ip_GetPendingPrivileged
+                0x000031f8                IntCtrl_Ip_GetActivePrivileged
+                0x0000322c                IntCtrl_Ip_Init
+                0x00003294                IntCtrl_Ip_InstallHandler
+                0x00003298                IntCtrl_Ip_EnableIrq
+                0x0000329c                IntCtrl_Ip_DisableIrq
+                0x000032a0                IntCtrl_Ip_SetPriority
+                0x000032a4                IntCtrl_Ip_GetPriority
+                0x000032a8                IntCtrl_Ip_ClearPending
+                0x000032ac                IntCtrl_Ip_SetPending
+                0x000032b0                IntCtrl_Ip_GetPending
+                0x000032be                IntCtrl_Ip_GetActive
+ .mcal_text     0x000032cc      0xdf0 ./RTD/src/Lpuart_Uart_Ip.o
+                0x00003528                Lpuart_Uart_Ip_Init
+                0x00003678                Lpuart_Uart_Ip_Deinit
+                0x000036f8                Lpuart_Uart_Ip_SyncSend
+                0x000037fc                Lpuart_Uart_Ip_AsyncSend
+                0x000038bc                Lpuart_Uart_Ip_GetTransmitStatus
+                0x00003924                Lpuart_Uart_Ip_AbortSendingData
+                0x0000398c                Lpuart_Uart_Ip_SyncReceive
+                0x00003b30                Lpuart_Uart_Ip_AsyncReceive
+                0x00003c28                Lpuart_Uart_Ip_GetReceiveStatus
+                0x00003c90                Lpuart_Uart_Ip_AbortReceivingData
+                0x00003d0c                Lpuart_Uart_Ip_SetBaudRate
+                0x00003e08                Lpuart_Uart_Ip_GetBaudRate
+                0x00003e34                Lpuart_Uart_Ip_SetTxBuffer
+                0x00003e68                Lpuart_Uart_Ip_SetRxBuffer
+                0x00003e9c                Lpuart_Uart_Ip_IrqHandler
+ .mcal_text     0x000040bc        0xe ./RTD/src/Lpuart_Uart_Ip_Irq.o
+                0x000040bc                LPUART_UART_IP_0_IRQHandler
+ .mcal_text     0x000040ca       0x1e ./RTD/src/OsIf_Timer.o
+                0x000040ca                OsIf_Init
+                0x000040d2                OsIf_GetCounter
+                0x000040d6                OsIf_GetElapsed
+                0x000040de                OsIf_SetTimerFrequency
+                0x000040e0                OsIf_MicrosToTicks
+ .mcal_text     0x000040e8       0x4a ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+                0x000040e8                OsIf_Timer_System_Internal_Init
+                0x000040fe                OsIf_Timer_System_Internal_GetCounter
+                0x0000410a                OsIf_Timer_System_Internal_GetElapsed
+ *fill*         0x00004132        0x2 
+ .mcal_text     0x00004134      0x2ec ./RTD/src/Port_Ci_Port_Ip.o
+                0x00004134                Port_Ci_Port_Ip_ConfigureInterleave
+                0x000041c8                Port_Ci_Port_Ip_Init
+                0x00004328                Port_Ci_Port_Ip_SetMuxModeSel
+                0x00004372                Port_Ci_Port_Ip_EnableDigitalFilter
+                0x000043a0                Port_Ci_Port_Ip_DisableDigitalFilter
+                0x000043d0                Port_Ci_Port_Ip_ConfigDigitalFilter
+                0x000043f8                Port_Ci_Port_Ip_SetGlobalPinControl
+ .mcal_text     0x00004420       0xc8 ./RTD/src/SchM_Dio.o
+                0x00004420                SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_00
+                0x00004454                SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_00
+                0x00004484                SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01
+                0x000044b8                SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01
+ .mcal_text     0x000044e8      0x12c ./RTD/src/SchM_Mcu.o
+                0x000044e8                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_00
+                0x0000451c                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_00
+                0x0000454c                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_01
+                0x00004580                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_01
+                0x000045b0                SchM_Enter_Mcu_MCU_EXCLUSIVE_AREA_02
+                0x000045e4                SchM_Exit_Mcu_MCU_EXCLUSIVE_AREA_02
+ .mcal_text     0x00004614      0xaf0 ./RTD/src/SchM_Port.o
+                0x00004614                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_00
+                0x00004648                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_00
+                0x00004678                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_01
+                0x000046ac                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_01
+                0x000046dc                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_02
+                0x00004710                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_02
+                0x00004740                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_03
+                0x00004774                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_03
+                0x000047a4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_04
+                0x000047d8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_04
+                0x00004808                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_05
+                0x0000483c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_05
+                0x0000486c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_06
+                0x000048a0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_06
+                0x000048d0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_07
+                0x00004904                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_07
+                0x00004934                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_08
+                0x00004968                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_08
+                0x00004998                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_09
+                0x000049cc                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_09
+                0x000049fc                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_10
+                0x00004a30                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_10
+                0x00004a60                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_11
+                0x00004a94                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_11
+                0x00004ac4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_12
+                0x00004af8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_12
+                0x00004b28                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_13
+                0x00004b5c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_13
+                0x00004b8c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_14
+                0x00004bc0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_14
+                0x00004bf0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_15
+                0x00004c24                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_15
+                0x00004c54                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_16
+                0x00004c88                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_16
+                0x00004cb8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_17
+                0x00004cec                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_17
+                0x00004d1c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_18
+                0x00004d50                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_18
+                0x00004d80                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_19
+                0x00004db4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_19
+                0x00004de4                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_20
+                0x00004e18                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_20
+                0x00004e48                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_21
+                0x00004e7c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_21
+                0x00004eac                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_22
+                0x00004ee0                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_22
+                0x00004f10                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_23
+                0x00004f44                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_23
+                0x00004f74                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_24
+                0x00004fa8                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_24
+                0x00004fd8                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_25
+                0x0000500c                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_25
+                0x0000503c                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_26
+                0x00005070                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_26
+                0x000050a0                SchM_Enter_Port_PORT_EXCLUSIVE_AREA_27
+                0x000050d4                SchM_Exit_Port_PORT_EXCLUSIVE_AREA_27
+ .mcal_text     0x00005104      0x898 ./RTD/src/SchM_Uart.o
+                0x00005104                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_00
+                0x00005138                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_00
+                0x00005168                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_01
+                0x0000519c                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_01
+                0x000051cc                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_02
+                0x00005200                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_02
+                0x00005230                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_03
+                0x00005264                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_03
+                0x00005294                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_04
+                0x000052c8                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_04
+                0x000052f8                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_05
+                0x0000532c                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_05
+                0x0000535c                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_06
+                0x00005390                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_06
+                0x000053c0                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_07
+                0x000053f4                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_07
+                0x00005424                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_08
+                0x00005458                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_08
+                0x00005488                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_09
+                0x000054bc                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_09
+                0x000054ec                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_10
+                0x00005520                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_10
+                0x00005550                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_11
+                0x00005584                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_11
+                0x000055b4                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_12
+                0x000055e8                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_12
+                0x00005618                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_13
+                0x0000564c                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_13
+                0x0000567c                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_14
+                0x000056b0                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_14
+                0x000056e0                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_15
+                0x00005714                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_15
+                0x00005744                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_16
+                0x00005778                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_16
+                0x000057a8                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_17
+                0x000057dc                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_17
+                0x0000580c                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_18
+                0x00005840                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_18
+                0x00005870                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_19
+                0x000058a4                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_19
+                0x000058d4                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_20
+                0x00005908                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_20
+                0x00005938                SchM_Enter_Uart_UART_EXCLUSIVE_AREA_21
+                0x0000596c                SchM_Exit_Uart_UART_EXCLUSIVE_AREA_21
+                0x0000599c                . = ALIGN (0x4)
+                0x0000599c                acfls_code_rom_start = .
+                0x0000599c                . = ALIGN (0x4)
  *(.acfls_code_rom)
-                0x00005848                . = ALIGN (0x4)
-                0x00005848                acfls_code_rom_end = .
-                0x00005848                acmem_43_infls_code_rom_start = .
+                0x0000599c                . = ALIGN (0x4)
+                0x0000599c                acfls_code_rom_end = .
+                0x0000599c                acmem_43_infls_code_rom_start = .
  *(.acmem_43_infls_code_rom)
-                0x00005848                . = ALIGN (0x4)
-                0x00005848                acmem_43_infls_code_rom_end = .
+                0x0000599c                . = ALIGN (0x4)
+                0x0000599c                acmem_43_infls_code_rom_end = .
  *(.init)
-                0x00005848                . = ALIGN (0x4)
+                0x0000599c                . = ALIGN (0x4)
  *(.fini)
-                0x00005848                . = ALIGN (0x4)
+                0x0000599c                . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x00005848       0x30 ./RTD/src/Lpuart_Uart_Ip.o
+ .rodata        0x0000599c       0x30 ./RTD/src/Lpuart_Uart_Ip.o
  *(.rodata*)
  .rodata.str1.1
-                0x00005878       0x30 ./src/main.o
-                0x000058a8                . = ALIGN (0x4)
+                0x000059cc       0x30 ./src/main.o
+                0x000059fc                . = ALIGN (0x4)
  *(.mcal_const_cfg)
  .mcal_const_cfg
-                0x000058a8      0x400 ./generate/src/Clock_Ip_Cfg.o
-                0x000058a8                Clock_Ip_aClockConfig
+                0x000059fc      0x400 ./generate/src/Clock_Ip_Cfg.o
+                0x000059fc                Clock_Ip_aClockConfig
  .mcal_const_cfg
-                0x00005ca8       0x14 ./generate/src/IntCtrl_Ip_Cfg.o
-                0x00005ca8                IntCtrlConfig_0
+                0x00005dfc       0x14 ./generate/src/IntCtrl_Ip_Cfg.o
+                0x00005dfc                IntCtrlConfig_0
  .mcal_const_cfg
-                0x00005cbc       0x28 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
-                0x00005cbc                Lpuart_Uart_Ip_xHwConfigPB_0
-                0x00005ce4                . = ALIGN (0x4)
+                0x00005e10       0x28 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+                0x00005e10                Lpuart_Uart_Ip_xHwConfigPB_0
+                0x00005e38                . = ALIGN (0x4)
  *(.mcal_const)
- .mcal_const    0x00005ce4      0x59e ./RTD/src/Clock_Ip_Data.o
-                0x00005ce4                Clock_Ip_aeHwDfsName
-                0x00005ce8                Clock_Ip_aeHwPllName
-                0x00005cec                Clock_Ip_aeSourceTypeClockName
-                0x00005da8                Clock_Ip_apxScgPeriphAsyncDivs
-                0x00005db8                Clock_Ip_au8DividerValueHardwareValue
-                0x00005df9                Clock_Ip_au8SelectorEntrySIMHardwareValue
-                0x00005e28                Clock_Ip_au8SelectorEntryPcsHardwareValue
-                0x00005e57                Clock_Ip_au8SelectorEntryScsHardwareValue
-                0x00005e86                Clock_Ip_au16SelectorEntryHardwareValue
-                0x00005edd                Clock_Ip_au8ClockFeatures
-                0x000061ec                Clock_Ip_au8CmuCallbackIndex
-                0x000061fb                Clock_Ip_au8PcfsCallbackIndex
-                0x0000620a                Clock_Ip_au8SelectorCallbackIndex
-                0x00006219                Clock_Ip_au8PllCallbackIndex
-                0x00006228                Clock_Ip_au8FractionalDividerCallbackIndex
-                0x00006237                Clock_Ip_au8GateCallbackIndex
-                0x00006246                Clock_Ip_au8IrcoscCallbackIndex
-                0x00006255                Clock_Ip_au8XoscCallbackIndex
-                0x00006264                Clock_Ip_au8DividerTriggerCallbackIndex
-                0x00006273                Clock_Ip_au8DividerCallbackIndex
- *fill*         0x00006282        0x2 
- .mcal_const    0x00006284       0x3c ./RTD/src/Clock_Ip_Divider.o
-                0x00006284                Clock_Ip_axDividerCallbacks
- .mcal_const    0x000062c0        0x8 ./RTD/src/Clock_Ip_DividerTrigger.o
-                0x000062c0                Clock_Ip_axDividerTriggerCallbacks
- .mcal_const    0x000062c8       0x20 ./RTD/src/Clock_Ip_ExtOsc.o
-                0x000062c8                Clock_Ip_axExtOscCallbacks
- .mcal_const    0x000062e8        0xc ./RTD/src/Clock_Ip_FracDiv.o
-                0x000062e8                Clock_Ip_axFracDivCallbacks
- .mcal_const    0x000062f4       0x38 ./RTD/src/Clock_Ip_Gate.o
-                0x000062f4                Clock_Ip_axGateCallbacks
- .mcal_const    0x0000632c       0x3c ./RTD/src/Clock_Ip_IntOsc.o
-                0x0000632c                Clock_Ip_axIntOscCallbacks
- .mcal_const    0x00006368       0x10 ./RTD/src/Clock_Ip_Monitor.o
-                0x00006368                Clock_Ip_axCmuCallbacks
- .mcal_const    0x00006378       0x28 ./RTD/src/Clock_Ip_Pll.o
-                0x00006378                Clock_Ip_axPllCallbacks
- .mcal_const    0x000063a0        0x4 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
-                0x000063a0                Clock_Ip_axPcfsCallbacks
- .mcal_const    0x000063a4       0x58 ./RTD/src/Clock_Ip_Selector.o
-                0x000063a4                Clock_Ip_axSelectorCallbacks
- .mcal_const    0x000063fc       0x20 ./RTD/src/Clock_Ip_Specific.o
- .mcal_const    0x0000641c        0xc ./RTD/src/Lpuart_Uart_Ip.o
- .mcal_const    0x00006428       0x28 ./RTD/src/Port_Ci_Port_Ip.o
-                0x00006428                Port_au32PortCiGpioBaseAddr
-                0x0000643c                Port_au32PortCiPortBaseAddr
-                0x00006450                . = ALIGN (0x4)
+ .mcal_const    0x00005e38      0x59e ./RTD/src/Clock_Ip_Data.o
+                0x00005e38                Clock_Ip_aeHwDfsName
+                0x00005e3c                Clock_Ip_aeHwPllName
+                0x00005e40                Clock_Ip_aeSourceTypeClockName
+                0x00005efc                Clock_Ip_apxScgPeriphAsyncDivs
+                0x00005f0c                Clock_Ip_au8DividerValueHardwareValue
+                0x00005f4d                Clock_Ip_au8SelectorEntrySIMHardwareValue
+                0x00005f7c                Clock_Ip_au8SelectorEntryPcsHardwareValue
+                0x00005fab                Clock_Ip_au8SelectorEntryScsHardwareValue
+                0x00005fda                Clock_Ip_au16SelectorEntryHardwareValue
+                0x00006031                Clock_Ip_au8ClockFeatures
+                0x00006340                Clock_Ip_au8CmuCallbackIndex
+                0x0000634f                Clock_Ip_au8PcfsCallbackIndex
+                0x0000635e                Clock_Ip_au8SelectorCallbackIndex
+                0x0000636d                Clock_Ip_au8PllCallbackIndex
+                0x0000637c                Clock_Ip_au8FractionalDividerCallbackIndex
+                0x0000638b                Clock_Ip_au8GateCallbackIndex
+                0x0000639a                Clock_Ip_au8IrcoscCallbackIndex
+                0x000063a9                Clock_Ip_au8XoscCallbackIndex
+                0x000063b8                Clock_Ip_au8DividerTriggerCallbackIndex
+                0x000063c7                Clock_Ip_au8DividerCallbackIndex
+ *fill*         0x000063d6        0x2 
+ .mcal_const    0x000063d8       0x3c ./RTD/src/Clock_Ip_Divider.o
+                0x000063d8                Clock_Ip_axDividerCallbacks
+ .mcal_const    0x00006414        0x8 ./RTD/src/Clock_Ip_DividerTrigger.o
+                0x00006414                Clock_Ip_axDividerTriggerCallbacks
+ .mcal_const    0x0000641c       0x20 ./RTD/src/Clock_Ip_ExtOsc.o
+                0x0000641c                Clock_Ip_axExtOscCallbacks
+ .mcal_const    0x0000643c        0xc ./RTD/src/Clock_Ip_FracDiv.o
+                0x0000643c                Clock_Ip_axFracDivCallbacks
+ .mcal_const    0x00006448       0x38 ./RTD/src/Clock_Ip_Gate.o
+                0x00006448                Clock_Ip_axGateCallbacks
+ .mcal_const    0x00006480       0x3c ./RTD/src/Clock_Ip_IntOsc.o
+                0x00006480                Clock_Ip_axIntOscCallbacks
+ .mcal_const    0x000064bc       0x10 ./RTD/src/Clock_Ip_Monitor.o
+                0x000064bc                Clock_Ip_axCmuCallbacks
+ .mcal_const    0x000064cc       0x28 ./RTD/src/Clock_Ip_Pll.o
+                0x000064cc                Clock_Ip_axPllCallbacks
+ .mcal_const    0x000064f4        0x4 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+                0x000064f4                Clock_Ip_axPcfsCallbacks
+ .mcal_const    0x000064f8       0x58 ./RTD/src/Clock_Ip_Selector.o
+                0x000064f8                Clock_Ip_axSelectorCallbacks
+ .mcal_const    0x00006550       0x20 ./RTD/src/Clock_Ip_Specific.o
+ .mcal_const    0x00006570        0xc ./RTD/src/Lpuart_Uart_Ip.o
+ .mcal_const    0x0000657c       0x28 ./RTD/src/Port_Ci_Port_Ip.o
+                0x0000657c                Port_au32PortCiGpioBaseAddr
+                0x00006590                Port_au32PortCiPortBaseAddr
+                0x000065a4                . = ALIGN (0x4)
  *(.mcal_const_no_cacheable)
-                0x00006450                . = ALIGN (0x4)
-                0x00006450                __init_table = .
+                0x000065a4                . = ALIGN (0x4)
+                0x000065a4                __init_table = .
  *(.init_table)
- .init_table    0x00006450       0x1c ./Project_Settings/Startup_Code/startup_cm4.o
-                0x0000646c                . = ALIGN (0x4)
-                0x0000646c                __zero_table = .
+ .init_table    0x000065a4       0x1c ./Project_Settings/Startup_Code/startup_cm4.o
+                0x000065c0                . = ALIGN (0x4)
+                0x000065c0                __zero_table = .
  *(.zero_table)
- .zero_table    0x0000646c        0xc ./Project_Settings/Startup_Code/startup_cm4.o
-                0x00006478                . = ALIGN (0x4)
+ .zero_table    0x000065c0        0xc ./Project_Settings/Startup_Code/startup_cm4.o
+                0x000065cc                . = ALIGN (0x4)
  *(.acmcu_code_rom)
-                0x00006478                . = ALIGN (0x4)
-                0x00006478                _etext = .
-                0x00006478                __DATA_ROM = .
+                0x000065cc                . = ALIGN (0x4)
+                0x000065cc                _etext = .
+                0x000065cc                __DATA_ROM = .
 
-.glue_7         0x00006478        0x0
- .glue_7        0x00006478        0x0 linker stubs
+.glue_7         0x000065cc        0x0
+ .glue_7        0x000065cc        0x0 linker stubs
 
-.glue_7t        0x00006478        0x0
- .glue_7t       0x00006478        0x0 linker stubs
+.glue_7t        0x000065cc        0x0
+ .glue_7t       0x000065cc        0x0 linker stubs
 
-.vfp11_veneer   0x00006478        0x0
- .vfp11_veneer  0x00006478        0x0 linker stubs
+.vfp11_veneer   0x000065cc        0x0
+ .vfp11_veneer  0x000065cc        0x0 linker stubs
 
-.v4_bx          0x00006478        0x0
- .v4_bx         0x00006478        0x0 linker stubs
+.v4_bx          0x000065cc        0x0
+ .v4_bx         0x000065cc        0x0 linker stubs
 
-.iplt           0x00006478        0x0
- .iplt          0x00006478        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
+.iplt           0x000065cc        0x0
+ .iplt          0x000065cc        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
 
-.igot.plt       0x00006478        0x0
- .igot.plt      0x00006478        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
+.igot.plt       0x000065cc        0x0
+ .igot.plt      0x000065cc        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
 
-.rel.dyn        0x00006478        0x0
- .rel.iplt      0x00006478        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
-                0x00006478                . = ALIGN (0x4)
+.rel.dyn        0x000065cc        0x0
+ .rel.iplt      0x000065cc        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
+                0x000065cc                . = ALIGN (0x4)
                 [!provide]                PROVIDE (__exidx_start = .)
 
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
-                0x00006478                . = ALIGN (0x4)
+                0x000065cc                . = ALIGN (0x4)
                 [!provide]                PROVIDE (__exidx_end = .)
 
 .ARM.extab      0x1fff8100        0x0
@@ -4021,7 +4178,7 @@ END GROUP
                 0x1fff8b10                . = ALIGN (0x4)
                 0x1fff8b10                __interrupts_ram_end = .
 
-.sram_data      0x1fff8b10       0x80 load address 0x00006478
+.sram_data      0x1fff8b10       0xbc load address 0x000065cc
                 0x1fff8b10                . = ALIGN (0x4)
                 0x1fff8b10                __data_ram_start = .
  *(.ramcode)
@@ -4050,6 +4207,7 @@ END GROUP
  .data          0x1fff8b14        0x0 ./RTD/src/Clock_Ip_Specific.o
  .data          0x1fff8b14        0x0 ./RTD/src/Det.o
  .data          0x1fff8b14        0x0 ./RTD/src/Det_stub.o
+ .data          0x1fff8b14        0x0 ./RTD/src/Gpio_Dio_Ip.o
  .data          0x1fff8b14        0x0 ./RTD/src/IntCtrl_Ip.o
  .data          0x1fff8b14        0x0 ./RTD/src/Lpuart_Uart_Ip.o
  .data          0x1fff8b14        0x0 ./RTD/src/Lpuart_Uart_Ip_Irq.o
@@ -4059,158 +4217,166 @@ END GROUP
  .data          0x1fff8b14        0x0 ./RTD/src/OsIf_Timer_System.o
  .data          0x1fff8b14        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
  .data          0x1fff8b14        0x0 ./RTD/src/Port_Ci_Port_Ip.o
+ .data          0x1fff8b14        0x0 ./RTD/src/SchM_Dio.o
  .data          0x1fff8b14        0x0 ./RTD/src/SchM_Mcu.o
  .data          0x1fff8b14        0x0 ./RTD/src/SchM_Port.o
  .data          0x1fff8b14        0x0 ./RTD/src/SchM_Uart.o
- .data          0x1fff8b14       0x78 ./board/Port_Ci_Port_Ip_Cfg.o
+ .data          0x1fff8b14       0xa0 ./board/Port_Ci_Port_Ip_Cfg.o
                 0x1fff8b14                g_pin_mux_InitConfigArr_PortContainer_0_BOARD_InitPeripherals
- .data          0x1fff8b8c        0x0 ./generate/src/Clock_Ip_Cfg.o
- .data          0x1fff8b8c        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
- .data          0x1fff8b8c        0x0 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .data          0x1fff8b8c        0x0 ./generate/src/OsIf_Cfg.o
- .data          0x1fff8b8c        0x0 ./src/main.o
- .data          0x1fff8b8c        0x0 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .data          0x1fff8bb4        0x0 ./generate/src/Clock_Ip_Cfg.o
+ .data          0x1fff8bb4        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
+ .data          0x1fff8bb4        0x0 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .data          0x1fff8bb4        0x0 ./generate/src/OsIf_Cfg.o
+ .data          0x1fff8bb4        0x0 ./src/main.o
+ .data          0x1fff8bb4        0x0 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
  *(.data*)
-                0x1fff8b8c                . = ALIGN (0x4)
+                0x1fff8bb4                . = ALIGN (0x4)
  *(.mcal_data)
- .mcal_data     0x1fff8b8c        0x1 ./RTD/src/Clock_Ip.o
-                0x1fff8b8c                Clock_Ip_bSentFromUpdateDriverContext
- .mcal_data     0x1fff8b8d        0x2 ./RTD/src/Clock_Ip_Specific.o
-                0x1fff8b90                . = ALIGN (0x4)
- *fill*         0x1fff8b8f        0x1 
+ .mcal_data     0x1fff8bb4        0x1 ./RTD/src/Clock_Ip.o
+                0x1fff8bb4                Clock_Ip_bSentFromUpdateDriverContext
+ .mcal_data     0x1fff8bb5        0x2 ./RTD/src/Clock_Ip_Specific.o
+ *fill*         0x1fff8bb7        0x1 
+ .mcal_data     0x1fff8bb8       0x14 ./RTD/src/Gpio_Dio_Ip.o
+                0x1fff8bb8                GpioBaseAdresses
+                0x1fff8bcc                . = ALIGN (0x4)
  *(.mcal_data_no_cacheable)
-                0x1fff8b90                . = ALIGN (0x4)
+                0x1fff8bcc                . = ALIGN (0x4)
  *(.mcal_shared_data)
-                0x1fff8b90                . = ALIGN (0x4)
-                0x1fff8b90                __data_ram_end = .
-                0x000064f8                __DATA_ROM_END = (__DATA_ROM + (__data_ram_end - __data_ram_start))
+                0x1fff8bcc                . = ALIGN (0x4)
+                0x1fff8bcc                __data_ram_end = .
+                0x00006688                __DATA_ROM_END = (__DATA_ROM + (__data_ram_end - __data_ram_start))
 
-.sram_bss       0x1fff8b90      0x500 load address 0x000064f8
-                0x1fff8b90                . = ALIGN (0x10)
-                0x1fff8b90                __sram_bss_start = .
+.sram_bss       0x1fff8bcc      0x514 load address 0x00006688
+                0x1fff8bd0                . = ALIGN (0x10)
+ *fill*         0x1fff8bcc        0x4 
+                0x1fff8bd0                __sram_bss_start = .
  *(.bss)
- .bss           0x1fff8b90        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
- .bss           0x1fff8b90        0x0 ./Project_Settings/Startup_Code/exceptions.o
- .bss           0x1fff8b90        0x0 ./Project_Settings/Startup_Code/nvic.o
- .bss           0x1fff8b90        0x0 ./Project_Settings/Startup_Code/startup.o
- .bss           0x1fff8b90        0x0 ./Project_Settings/Startup_Code/startup_cm4.o
- .bss           0x1fff8b90        0x4 ./Project_Settings/Startup_Code/system.o
-                0x1fff8b90                RESET_CATCH_CORE
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Data.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Divider.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_DividerTrigger.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_ExtOsc.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_FracDiv.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Frequency.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Gate.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_IntOsc.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Irq.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Monitor.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Pll.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Selector.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Clock_Ip_Specific.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Det.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Det_stub.o
- .bss           0x1fff8b94        0x0 ./RTD/src/IntCtrl_Ip.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Lpuart_Uart_Ip.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .bss           0x1fff8b94        0x0 ./RTD/src/OsIf_Interrupts.o
- .bss           0x1fff8b94        0x0 ./RTD/src/OsIf_Software_Semaphore.o
- .bss           0x1fff8b94        0x0 ./RTD/src/OsIf_Timer.o
- .bss           0x1fff8b94        0x0 ./RTD/src/OsIf_Timer_System.o
- .bss           0x1fff8b94        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .bss           0x1fff8b94        0x0 ./RTD/src/Port_Ci_Port_Ip.o
- .bss           0x1fff8b94        0x0 ./RTD/src/SchM_Mcu.o
- .bss           0x1fff8b94        0x0 ./RTD/src/SchM_Port.o
- .bss           0x1fff8b94        0x0 ./RTD/src/SchM_Uart.o
- .bss           0x1fff8b94        0x0 ./board/Port_Ci_Port_Ip_Cfg.o
- .bss           0x1fff8b94        0x0 ./generate/src/Clock_Ip_Cfg.o
- .bss           0x1fff8b94        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
- .bss           0x1fff8b94        0x0 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .bss           0x1fff8b94        0x0 ./generate/src/OsIf_Cfg.o
- .bss           0x1fff8b94        0x4 ./src/main.o
-                0x1fff8b94                exit_code
- .bss           0x1fff8b98        0x0 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .bss           0x1fff8bd0        0x0 ./Project_Settings/Startup_Code/Vector_Table.o
+ .bss           0x1fff8bd0        0x0 ./Project_Settings/Startup_Code/exceptions.o
+ .bss           0x1fff8bd0        0x0 ./Project_Settings/Startup_Code/nvic.o
+ .bss           0x1fff8bd0        0x0 ./Project_Settings/Startup_Code/startup.o
+ .bss           0x1fff8bd0        0x0 ./Project_Settings/Startup_Code/startup_cm4.o
+ .bss           0x1fff8bd0        0x4 ./Project_Settings/Startup_Code/system.o
+                0x1fff8bd0                RESET_CATCH_CORE
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Data.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Divider.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_DividerTrigger.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_ExtOsc.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_FracDiv.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Frequency.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Gate.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_IntOsc.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Irq.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Monitor.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Pll.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_ProgFreqSwitch.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Selector.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Clock_Ip_Specific.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Det.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Det_stub.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Gpio_Dio_Ip.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/IntCtrl_Ip.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Lpuart_Uart_Ip.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/OsIf_Interrupts.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/OsIf_Software_Semaphore.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/OsIf_Timer.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/OsIf_Timer_System.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/Port_Ci_Port_Ip.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/SchM_Dio.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/SchM_Mcu.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/SchM_Port.o
+ .bss           0x1fff8bd4        0x0 ./RTD/src/SchM_Uart.o
+ .bss           0x1fff8bd4        0x0 ./board/Port_Ci_Port_Ip_Cfg.o
+ .bss           0x1fff8bd4        0x0 ./generate/src/Clock_Ip_Cfg.o
+ .bss           0x1fff8bd4        0x0 ./generate/src/IntCtrl_Ip_Cfg.o
+ .bss           0x1fff8bd4        0x0 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .bss           0x1fff8bd4        0x0 ./generate/src/OsIf_Cfg.o
+ .bss           0x1fff8bd4        0x4 ./src/main.o
+                0x1fff8bd4                exit_code
+ .bss           0x1fff8bd8        0x0 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
  *(.bss*)
-                0x1fff8ba0                . = ALIGN (0x10)
- *fill*         0x1fff8b98        0x8 
+                0x1fff8be0                . = ALIGN (0x10)
+ *fill*         0x1fff8bd8        0x8 
  *(.mcal_bss)
- .mcal_bss      0x1fff8ba0       0x61 ./RTD/src/Clock_Ip.o
-                0x1fff8ba0                Clock_Ip_FreqIds
- *fill*         0x1fff8c01        0x3 
- .mcal_bss      0x1fff8c04      0x13c ./RTD/src/Clock_Ip_Specific.o
-                0x1fff8d40                . = ALIGN (0x10)
-                0x1fff8d40                __non_cacheable_bss_start = .
+ .mcal_bss      0x1fff8be0       0x61 ./RTD/src/Clock_Ip.o
+                0x1fff8be0                Clock_Ip_FreqIds
+ *fill*         0x1fff8c41        0x3 
+ .mcal_bss      0x1fff8c44      0x13c ./RTD/src/Clock_Ip_Specific.o
+                0x1fff8d80                . = ALIGN (0x10)
+                0x1fff8d80                __non_cacheable_bss_start = .
  *(.mcal_bss_no_cacheable)
  .mcal_bss_no_cacheable
-                0x1fff8d40      0x168 ./RTD/src/Det.o
-                0x1fff8d40                Det_NextIdxList
-                0x1fff8d54                Det_RuntimeErrorId
-                0x1fff8d60                Det_aErrorState
-                0x1fff8d84                Det_Runtime_NextIdxList
-                0x1fff8d98                Det_aRuntimeErrorState
-                0x1fff8dbc                Det_ModuleId
-                0x1fff8dd0                Det_numTransientEventErrors
-                0x1fff8dd4                Det_TransientInstanceId
-                0x1fff8dde                Det_RuntimeModuleId
-                0x1fff8df2                Det_TransientFaultId
-                0x1fff8dfc                Det_OverflowErrorFlag
-                0x1fff8dfe                Det_Transient_Head
-                0x1fff8e00                Det_RuntimeInstanceId
-                0x1fff8e0c                Det_ModuleState
-                0x1fff8e10                Det_OverflowRuntimeErrorFlag
-                0x1fff8e11                Det_RuntimeApiId
-                0x1fff8e1b                Det_OverflowTransientErrorFlag
-                0x1fff8e1c                Det_Head
-                0x1fff8e20                Det_numEventErrors
-                0x1fff8e24                Det_Runtime_Head
-                0x1fff8e26                Det_Tail
-                0x1fff8e28                Det_InstanceId
-                0x1fff8e34                Det_numRuntimeEventErrors
-                0x1fff8e38                Det_Runtime_Tail
-                0x1fff8e3a                Det_TransientApiId
-                0x1fff8e44                Det_ApiId
-                0x1fff8e4e                Det_Transient_NextIdxList
-                0x1fff8e64                Det_aTransientErrorState
-                0x1fff8e88                Det_Transient_Tail
-                0x1fff8e8a                Det_ErrorId
-                0x1fff8e94                Det_TransientModuleId
+                0x1fff8d80      0x168 ./RTD/src/Det.o
+                0x1fff8d80                Det_NextIdxList
+                0x1fff8d94                Det_RuntimeErrorId
+                0x1fff8da0                Det_aErrorState
+                0x1fff8dc4                Det_Runtime_NextIdxList
+                0x1fff8dd8                Det_aRuntimeErrorState
+                0x1fff8dfc                Det_ModuleId
+                0x1fff8e10                Det_numTransientEventErrors
+                0x1fff8e14                Det_TransientInstanceId
+                0x1fff8e1e                Det_RuntimeModuleId
+                0x1fff8e32                Det_TransientFaultId
+                0x1fff8e3c                Det_OverflowErrorFlag
+                0x1fff8e3e                Det_Transient_Head
+                0x1fff8e40                Det_RuntimeInstanceId
+                0x1fff8e4c                Det_ModuleState
+                0x1fff8e50                Det_OverflowRuntimeErrorFlag
+                0x1fff8e51                Det_RuntimeApiId
+                0x1fff8e5b                Det_OverflowTransientErrorFlag
+                0x1fff8e5c                Det_Head
+                0x1fff8e60                Det_numEventErrors
+                0x1fff8e64                Det_Runtime_Head
+                0x1fff8e66                Det_Tail
+                0x1fff8e68                Det_InstanceId
+                0x1fff8e74                Det_numRuntimeEventErrors
+                0x1fff8e78                Det_Runtime_Tail
+                0x1fff8e7a                Det_TransientApiId
+                0x1fff8e84                Det_ApiId
+                0x1fff8e8e                Det_Transient_NextIdxList
+                0x1fff8ea4                Det_aTransientErrorState
+                0x1fff8ec8                Det_Transient_Tail
+                0x1fff8eca                Det_ErrorId
+                0x1fff8ed4                Det_TransientModuleId
  .mcal_bss_no_cacheable
-                0x1fff8ea8       0x38 ./RTD/src/Lpuart_Uart_Ip.o
-                0x1fff8ea8                Lpuart_Uart_Ip_apStateStructure
+                0x1fff8ee8       0x38 ./RTD/src/Lpuart_Uart_Ip.o
+                0x1fff8ee8                Lpuart_Uart_Ip_apStateStructure
  .mcal_bss_no_cacheable
-                0x1fff8ee0       0x18 ./RTD/src/SchM_Mcu.o
+                0x1fff8f20       0x10 ./RTD/src/SchM_Dio.o
  .mcal_bss_no_cacheable
-                0x1fff8ef8       0xe0 ./RTD/src/SchM_Port.o
+                0x1fff8f30       0x18 ./RTD/src/SchM_Mcu.o
  .mcal_bss_no_cacheable
-                0x1fff8fd8       0xb0 ./RTD/src/SchM_Uart.o
-                0x1fff9090                . = ALIGN (0x10)
- *fill*         0x1fff9088        0x8 
-                0x1fff9090                __non_cacheable_bss_end = .
-                0x1fff9090                __shareable_bss_start = .
+                0x1fff8f48       0xe0 ./RTD/src/SchM_Port.o
+ .mcal_bss_no_cacheable
+                0x1fff9028       0xb0 ./RTD/src/SchM_Uart.o
+                0x1fff90e0                . = ALIGN (0x10)
+ *fill*         0x1fff90d8        0x8 
+                0x1fff90e0                __non_cacheable_bss_end = .
+                0x1fff90e0                __shareable_bss_start = .
  *(.mcal_shared_bss)
-                0x1fff9090                . = ALIGN (0x10)
-                0x1fff9090                __shareable_bss_end = .
-                0x1fff9090                __sram_bss_end = .
+                0x1fff90e0                . = ALIGN (0x10)
+                0x1fff90e0                __shareable_bss_end = .
+                0x1fff90e0                __sram_bss_end = .
 
 .acfls_code_ram
-                0x1fff9090        0x0
-                0x1fff9090                . = (. + (acfls_code_rom_end - acfls_code_rom_start))
+                0x1fff90e0        0x0
+                0x1fff90e0                . = (. + (acfls_code_rom_end - acfls_code_rom_start))
 
 .acmem_43_infls_code_ram
-                0x1fff9090        0x0
-                0x1fff9090                . = (. + (acmem_43_infls_code_rom_end - acmem_43_infls_code_rom_start))
+                0x1fff90e0        0x0
+                0x1fff90e0                . = (. + (acmem_43_infls_code_rom_end - acmem_43_infls_code_rom_start))
 
-.heap           0x1fff9090      0x200 load address 0x000069f8
-                0x1fff9090                . = ALIGN (0x4)
-                0x1fff9090                _end = .
-                0x1fff9090                end = .
-                0x1fff9090                _heap_start = .
-                0x1fff9290                . = (. + HEAP_SIZE)
- *fill*         0x1fff9090      0x200 
-                0x1fff9290                _heap_end = .
+.heap           0x1fff90e0      0x200 load address 0x00006b9c
+                0x1fff90e0                . = ALIGN (0x4)
+                0x1fff90e0                _end = .
+                0x1fff90e0                end = .
+                0x1fff90e0                _heap_start = .
+                0x1fff92e0                . = (. + HEAP_SIZE)
+ *fill*         0x1fff90e0      0x200 
+                0x1fff92e0                _heap_end = .
 
 int_results     0x1fff8000      0x100
                 0x1fff8000                . = ALIGN (0x4)
@@ -4222,34 +4388,34 @@ int_results     0x1fff8000      0x100
                 0x1fff8000                __INT_SRAM_START = ORIGIN (int_sram_results)
                 0x20007000                __INT_SRAM_END = ORIGIN (ram_rsvd2)
                 0x1fff8b10                __RAM_INIT_START = __data_ram_start
-                0x1fff8b90                __RAM_INIT_END = __data_ram_end
-                0x00006478                __ROM_INIT_START = __DATA_ROM
-                0x000064f8                __ROM_INIT_END = __DATA_ROM_END
-                0x1fff8b90                __BSS_SRAM_START = __sram_bss_start
-                0x1fff9090                __BSS_SRAM_END = __sram_bss_end
-                0x00000500                __BSS_SRAM_SIZE = (__sram_bss_end - __sram_bss_start)
+                0x1fff8bcc                __RAM_INIT_END = __data_ram_end
+                0x000065cc                __ROM_INIT_START = __DATA_ROM
+                0x00006688                __ROM_INIT_END = __DATA_ROM_END
+                0x1fff8bd0                __BSS_SRAM_START = __sram_bss_start
+                0x1fff90e0                __BSS_SRAM_END = __sram_bss_end
+                0x00000510                __BSS_SRAM_SIZE = (__sram_bss_end - __sram_bss_start)
                 0x1fff8800                __RAM_INTERRUPT_START = __interrupts_ram_start
                 0x00000000                __ROM_INTERRUPT_START = __interrupts_rom_start
                 0x00000310                __ROM_INTERRUPT_END = __interrupts_rom_end
-                0x00006450                __INIT_TABLE = __init_table
-                0x0000646c                __ZERO_TABLE = __zero_table
+                0x000065a4                __INIT_TABLE = __init_table
+                0x000065c0                __ZERO_TABLE = __zero_table
                 0x00000001                __RAM_INIT = 0x1
-                0x00005848                Fls_ACEraseRomStart = acfls_code_rom_start
-                0x00005848                Fls_ACEraseRomEnd = acfls_code_rom_end
+                0x0000599c                Fls_ACEraseRomStart = acfls_code_rom_start
+                0x0000599c                Fls_ACEraseRomEnd = acfls_code_rom_end
                 0x00000000                Fls_ACEraseSize = (((acfls_code_rom_end - acfls_code_rom_start) + 0x3) / 0x4)
-                0x00005848                Fls_ACWriteRomStart = acfls_code_rom_start
-                0x00005848                Fls_ACWriteRomEnd = acfls_code_rom_end
+                0x0000599c                Fls_ACWriteRomStart = acfls_code_rom_start
+                0x0000599c                Fls_ACWriteRomEnd = acfls_code_rom_end
                 0x00000000                Fls_ACWriteSize = (((acfls_code_rom_end - acfls_code_rom_start) + 0x3) / 0x4)
-                0x1fff9090                _ERASE_FUNC_ADDRESS_ = ADDR (.acfls_code_ram)
-                0x1fff9090                _WRITE_FUNC_ADDRESS_ = ADDR (.acfls_code_ram)
-                0x00005848                Mem_43_INFLS_ACEraseRomStart = acmem_43_infls_code_rom_start
-                0x00005848                Mem_43_INFLS_ACEraseRomEnd = acmem_43_infls_code_rom_end
+                0x1fff90e0                _ERASE_FUNC_ADDRESS_ = ADDR (.acfls_code_ram)
+                0x1fff90e0                _WRITE_FUNC_ADDRESS_ = ADDR (.acfls_code_ram)
+                0x0000599c                Mem_43_INFLS_ACEraseRomStart = acmem_43_infls_code_rom_start
+                0x0000599c                Mem_43_INFLS_ACEraseRomEnd = acmem_43_infls_code_rom_end
                 0x00000000                Mem_43_INFLS_ACEraseSize = (((acmem_43_infls_code_rom_end - acmem_43_infls_code_rom_start) + 0x3) / 0x4)
-                0x00005848                Mem_43_INFLS_ACWriteRomStart = acmem_43_infls_code_rom_start
-                0x00005848                Mem_43_INFLS_ACWriteRomEnd = acmem_43_infls_code_rom_end
+                0x0000599c                Mem_43_INFLS_ACWriteRomStart = acmem_43_infls_code_rom_start
+                0x0000599c                Mem_43_INFLS_ACWriteRomEnd = acmem_43_infls_code_rom_end
                 0x00000000                Mem_43_INFLS_ACWriteSize = (((acmem_43_infls_code_rom_end - acmem_43_infls_code_rom_start) + 0x3) / 0x4)
-                0x1fff9090                _MEM_43_INFLS_ERASE_FUNC_ADDRESS_ = ADDR (.acmem_43_infls_code_ram)
-                0x1fff9090                _MEM_43_INFLS_WRITE_FUNC_ADDRESS_ = ADDR (.acmem_43_infls_code_ram)
+                0x1fff90e0                _MEM_43_INFLS_ERASE_FUNC_ADDRESS_ = ADDR (.acmem_43_infls_code_ram)
+                0x1fff90e0                _MEM_43_INFLS_WRITE_FUNC_ADDRESS_ = ADDR (.acmem_43_infls_code_ram)
                 0x1fff8800                __ENTRY_VTABLE = __RAM_INTERRUPT_START
 OUTPUT(BLANK_UART_S32K144_TEST_1512026.elf elf32-littlearm)
 LOAD linker stubs
@@ -4303,43 +4469,47 @@ LOAD linker stubs
  .ARM.attributes
                 0x00000459       0x34 ./RTD/src/Det_stub.o
  .ARM.attributes
-                0x0000048d       0x34 ./RTD/src/IntCtrl_Ip.o
+                0x0000048d       0x34 ./RTD/src/Gpio_Dio_Ip.o
  .ARM.attributes
-                0x000004c1       0x34 ./RTD/src/Lpuart_Uart_Ip.o
+                0x000004c1       0x34 ./RTD/src/IntCtrl_Ip.o
  .ARM.attributes
-                0x000004f5       0x34 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+                0x000004f5       0x34 ./RTD/src/Lpuart_Uart_Ip.o
  .ARM.attributes
-                0x00000529       0x39 ./RTD/src/OsIf_Interrupts.o
+                0x00000529       0x34 ./RTD/src/Lpuart_Uart_Ip_Irq.o
  .ARM.attributes
-                0x00000562       0x39 ./RTD/src/OsIf_Software_Semaphore.o
+                0x0000055d       0x39 ./RTD/src/OsIf_Interrupts.o
  .ARM.attributes
-                0x0000059b       0x34 ./RTD/src/OsIf_Timer.o
+                0x00000596       0x39 ./RTD/src/OsIf_Software_Semaphore.o
  .ARM.attributes
-                0x000005cf       0x39 ./RTD/src/OsIf_Timer_System.o
+                0x000005cf       0x34 ./RTD/src/OsIf_Timer.o
  .ARM.attributes
-                0x00000608       0x34 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+                0x00000603       0x39 ./RTD/src/OsIf_Timer_System.o
  .ARM.attributes
-                0x0000063c       0x34 ./RTD/src/Port_Ci_Port_Ip.o
+                0x0000063c       0x34 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
  .ARM.attributes
-                0x00000670       0x34 ./RTD/src/SchM_Mcu.o
+                0x00000670       0x34 ./RTD/src/Port_Ci_Port_Ip.o
  .ARM.attributes
-                0x000006a4       0x34 ./RTD/src/SchM_Port.o
+                0x000006a4       0x34 ./RTD/src/SchM_Dio.o
  .ARM.attributes
-                0x000006d8       0x34 ./RTD/src/SchM_Uart.o
+                0x000006d8       0x34 ./RTD/src/SchM_Mcu.o
  .ARM.attributes
-                0x0000070c       0x39 ./board/Port_Ci_Port_Ip_Cfg.o
+                0x0000070c       0x34 ./RTD/src/SchM_Port.o
  .ARM.attributes
-                0x00000745       0x39 ./generate/src/Clock_Ip_Cfg.o
+                0x00000740       0x34 ./RTD/src/SchM_Uart.o
  .ARM.attributes
-                0x0000077e       0x39 ./generate/src/IntCtrl_Ip_Cfg.o
+                0x00000774       0x39 ./board/Port_Ci_Port_Ip_Cfg.o
  .ARM.attributes
-                0x000007b7       0x39 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+                0x000007ad       0x39 ./generate/src/Clock_Ip_Cfg.o
  .ARM.attributes
-                0x000007f0       0x39 ./generate/src/OsIf_Cfg.o
+                0x000007e6       0x39 ./generate/src/IntCtrl_Ip_Cfg.o
  .ARM.attributes
-                0x00000829       0x34 ./src/main.o
+                0x0000081f       0x39 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
  .ARM.attributes
-                0x0000085d       0x34 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+                0x00000858       0x39 ./generate/src/OsIf_Cfg.o
+ .ARM.attributes
+                0x00000891       0x34 ./src/main.o
+ .ARM.attributes
+                0x000008c5       0x34 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
 
 .comment        0x00000000       0x88
  .comment       0x00000000       0x88 ./Project_Settings/Startup_Code/exceptions.o
@@ -4364,6 +4534,7 @@ LOAD linker stubs
  .comment       0x00000088       0x89 ./RTD/src/Clock_Ip_Specific.o
  .comment       0x00000088       0x89 ./RTD/src/Det.o
  .comment       0x00000088       0x89 ./RTD/src/Det_stub.o
+ .comment       0x00000088       0x89 ./RTD/src/Gpio_Dio_Ip.o
  .comment       0x00000088       0x89 ./RTD/src/IntCtrl_Ip.o
  .comment       0x00000088       0x89 ./RTD/src/Lpuart_Uart_Ip.o
  .comment       0x00000088       0x89 ./RTD/src/Lpuart_Uart_Ip_Irq.o
@@ -4373,6 +4544,7 @@ LOAD linker stubs
  .comment       0x00000088       0x89 ./RTD/src/OsIf_Timer_System.o
  .comment       0x00000088       0x89 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
  .comment       0x00000088       0x89 ./RTD/src/Port_Ci_Port_Ip.o
+ .comment       0x00000088       0x89 ./RTD/src/SchM_Dio.o
  .comment       0x00000088       0x89 ./RTD/src/SchM_Mcu.o
  .comment       0x00000088       0x89 ./RTD/src/SchM_Port.o
  .comment       0x00000088       0x89 ./RTD/src/SchM_Uart.o
@@ -4384,7 +4556,7 @@ LOAD linker stubs
  .comment       0x00000088       0x89 ./src/main.o
  .comment       0x00000088       0x89 c:/nxp/s32ds.3.6.3/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
 
-.debug_info     0x00000000    0x1a7bb
+.debug_info     0x00000000    0x1af0c
  .debug_info    0x00000000      0x139 ./Project_Settings/Startup_Code/exceptions.o
  .debug_info    0x00000139      0x47e ./Project_Settings/Startup_Code/nvic.o
  .debug_info    0x000005b7      0x260 ./Project_Settings/Startup_Code/startup.o
@@ -4407,26 +4579,28 @@ LOAD linker stubs
  .debug_info    0x0000b12c     0x201b ./RTD/src/Clock_Ip_Specific.o
  .debug_info    0x0000d147      0xe0f ./RTD/src/Det.o
  .debug_info    0x0000df56      0x5d6 ./RTD/src/Det_stub.o
- .debug_info    0x0000e52c      0xf2c ./RTD/src/IntCtrl_Ip.o
- .debug_info    0x0000f458     0x3bd3 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_info    0x0001302b       0xb8 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_info    0x000130e3       0x7d ./RTD/src/OsIf_Interrupts.o
- .debug_info    0x00013160       0x7d ./RTD/src/OsIf_Software_Semaphore.o
- .debug_info    0x000131dd      0x2ce ./RTD/src/OsIf_Timer.o
- .debug_info    0x000134ab       0x7d ./RTD/src/OsIf_Timer_System.o
- .debug_info    0x00013528      0x197 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_info    0x000136bf      0xe06 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_info    0x000144c5      0x39d ./RTD/src/SchM_Mcu.o
- .debug_info    0x00014862     0x17a2 ./RTD/src/SchM_Port.o
- .debug_info    0x00016004     0x12d4 ./RTD/src/SchM_Uart.o
- .debug_info    0x000172d8      0x41a ./board/Port_Ci_Port_Ip_Cfg.o
- .debug_info    0x000176f2      0xe1e ./generate/src/Clock_Ip_Cfg.o
- .debug_info    0x00018510      0x421 ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_info    0x00018931      0x3c3 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .debug_info    0x00018cf4       0x7d ./generate/src/OsIf_Cfg.o
- .debug_info    0x00018d71     0x1a4a ./src/main.o
+ .debug_info    0x0000e52c      0x3e2 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_info    0x0000e90e      0xf2c ./RTD/src/IntCtrl_Ip.o
+ .debug_info    0x0000f83a     0x3bd3 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_info    0x0001340d       0xb8 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_info    0x000134c5       0x7d ./RTD/src/OsIf_Interrupts.o
+ .debug_info    0x00013542       0x7d ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_info    0x000135bf      0x2ce ./RTD/src/OsIf_Timer.o
+ .debug_info    0x0001388d       0x7d ./RTD/src/OsIf_Timer_System.o
+ .debug_info    0x0001390a      0x197 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_info    0x00013aa1      0xe06 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_info    0x000148a7      0x2d0 ./RTD/src/SchM_Dio.o
+ .debug_info    0x00014b77      0x39d ./RTD/src/SchM_Mcu.o
+ .debug_info    0x00014f14     0x17a2 ./RTD/src/SchM_Port.o
+ .debug_info    0x000166b6     0x12d4 ./RTD/src/SchM_Uart.o
+ .debug_info    0x0001798a      0x41a ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_info    0x00017da4      0xe1e ./generate/src/Clock_Ip_Cfg.o
+ .debug_info    0x00018bc2      0x421 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_info    0x00018fe3      0x3c3 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_info    0x000193a6       0x7d ./generate/src/OsIf_Cfg.o
+ .debug_info    0x00019423     0x1ae9 ./src/main.o
 
-.debug_abbrev   0x00000000     0x3d6d
+.debug_abbrev   0x00000000     0x407e
  .debug_abbrev  0x00000000       0x47 ./Project_Settings/Startup_Code/exceptions.o
  .debug_abbrev  0x00000047      0x111 ./Project_Settings/Startup_Code/nvic.o
  .debug_abbrev  0x00000158      0x128 ./Project_Settings/Startup_Code/startup.o
@@ -4449,26 +4623,28 @@ LOAD linker stubs
  .debug_abbrev  0x00001f03      0x319 ./RTD/src/Clock_Ip_Specific.o
  .debug_abbrev  0x0000221c      0x281 ./RTD/src/Det.o
  .debug_abbrev  0x0000249d      0x162 ./RTD/src/Det_stub.o
- .debug_abbrev  0x000025ff      0x2bd ./RTD/src/IntCtrl_Ip.o
- .debug_abbrev  0x000028bc      0x39b ./RTD/src/Lpuart_Uart_Ip.o
- .debug_abbrev  0x00002c57       0x73 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_abbrev  0x00002cca       0x29 ./RTD/src/OsIf_Interrupts.o
- .debug_abbrev  0x00002cf3       0x29 ./RTD/src/OsIf_Software_Semaphore.o
- .debug_abbrev  0x00002d1c      0x1ad ./RTD/src/OsIf_Timer.o
- .debug_abbrev  0x00002ec9       0x29 ./RTD/src/OsIf_Timer_System.o
- .debug_abbrev  0x00002ef2      0x120 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_abbrev  0x00003012      0x337 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_abbrev  0x00003349      0x133 ./RTD/src/SchM_Mcu.o
- .debug_abbrev  0x0000347c      0x133 ./RTD/src/SchM_Port.o
- .debug_abbrev  0x000035af      0x133 ./RTD/src/SchM_Uart.o
- .debug_abbrev  0x000036e2      0x101 ./board/Port_Ci_Port_Ip_Cfg.o
- .debug_abbrev  0x000037e3      0x10a ./generate/src/Clock_Ip_Cfg.o
- .debug_abbrev  0x000038ed       0xe8 ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_abbrev  0x000039d5       0xee ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .debug_abbrev  0x00003ac3       0x29 ./generate/src/OsIf_Cfg.o
- .debug_abbrev  0x00003aec      0x281 ./src/main.o
+ .debug_abbrev  0x000025ff      0x1c0 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_abbrev  0x000027bf      0x2bd ./RTD/src/IntCtrl_Ip.o
+ .debug_abbrev  0x00002a7c      0x39b ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_abbrev  0x00002e17       0x73 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_abbrev  0x00002e8a       0x29 ./RTD/src/OsIf_Interrupts.o
+ .debug_abbrev  0x00002eb3       0x29 ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_abbrev  0x00002edc      0x1ad ./RTD/src/OsIf_Timer.o
+ .debug_abbrev  0x00003089       0x29 ./RTD/src/OsIf_Timer_System.o
+ .debug_abbrev  0x000030b2      0x120 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_abbrev  0x000031d2      0x337 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_abbrev  0x00003509      0x133 ./RTD/src/SchM_Dio.o
+ .debug_abbrev  0x0000363c      0x133 ./RTD/src/SchM_Mcu.o
+ .debug_abbrev  0x0000376f      0x133 ./RTD/src/SchM_Port.o
+ .debug_abbrev  0x000038a2      0x133 ./RTD/src/SchM_Uart.o
+ .debug_abbrev  0x000039d5      0x101 ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_abbrev  0x00003ad6      0x10a ./generate/src/Clock_Ip_Cfg.o
+ .debug_abbrev  0x00003be0       0xe8 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_abbrev  0x00003cc8       0xee ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_abbrev  0x00003db6       0x29 ./generate/src/OsIf_Cfg.o
+ .debug_abbrev  0x00003ddf      0x29f ./src/main.o
 
-.debug_aranges  0x00000000      0xee0
+.debug_aranges  0x00000000      0xf78
  .debug_aranges
                 0x00000000       0x28 ./Project_Settings/Startup_Code/exceptions.o
  .debug_aranges
@@ -4514,43 +4690,47 @@ LOAD linker stubs
  .debug_aranges
                 0x000007a0       0x48 ./RTD/src/Det_stub.o
  .debug_aranges
-                0x000007e8       0xb8 ./RTD/src/IntCtrl_Ip.o
+                0x000007e8       0x58 ./RTD/src/Gpio_Dio_Ip.o
  .debug_aranges
-                0x000008a0       0xc0 ./RTD/src/Lpuart_Uart_Ip.o
+                0x00000840       0xb8 ./RTD/src/IntCtrl_Ip.o
  .debug_aranges
-                0x00000960       0x20 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+                0x000008f8       0xc0 ./RTD/src/Lpuart_Uart_Ip.o
  .debug_aranges
-                0x00000980       0x18 ./RTD/src/OsIf_Interrupts.o
+                0x000009b8       0x20 ./RTD/src/Lpuart_Uart_Ip_Irq.o
  .debug_aranges
-                0x00000998       0x18 ./RTD/src/OsIf_Software_Semaphore.o
+                0x000009d8       0x18 ./RTD/src/OsIf_Interrupts.o
  .debug_aranges
-                0x000009b0       0x40 ./RTD/src/OsIf_Timer.o
+                0x000009f0       0x18 ./RTD/src/OsIf_Software_Semaphore.o
  .debug_aranges
-                0x000009f0       0x18 ./RTD/src/OsIf_Timer_System.o
+                0x00000a08       0x40 ./RTD/src/OsIf_Timer.o
  .debug_aranges
-                0x00000a08       0x30 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+                0x00000a48       0x18 ./RTD/src/OsIf_Timer_System.o
  .debug_aranges
-                0x00000a38       0x58 ./RTD/src/Port_Ci_Port_Ip.o
+                0x00000a60       0x30 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
  .debug_aranges
-                0x00000a90       0x50 ./RTD/src/SchM_Mcu.o
+                0x00000a90       0x58 ./RTD/src/Port_Ci_Port_Ip.o
  .debug_aranges
-                0x00000ae0      0x1e0 ./RTD/src/SchM_Port.o
+                0x00000ae8       0x40 ./RTD/src/SchM_Dio.o
  .debug_aranges
-                0x00000cc0      0x180 ./RTD/src/SchM_Uart.o
+                0x00000b28       0x50 ./RTD/src/SchM_Mcu.o
  .debug_aranges
-                0x00000e40       0x18 ./board/Port_Ci_Port_Ip_Cfg.o
+                0x00000b78      0x1e0 ./RTD/src/SchM_Port.o
  .debug_aranges
-                0x00000e58       0x18 ./generate/src/Clock_Ip_Cfg.o
+                0x00000d58      0x180 ./RTD/src/SchM_Uart.o
  .debug_aranges
-                0x00000e70       0x18 ./generate/src/IntCtrl_Ip_Cfg.o
+                0x00000ed8       0x18 ./board/Port_Ci_Port_Ip_Cfg.o
  .debug_aranges
-                0x00000e88       0x18 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+                0x00000ef0       0x18 ./generate/src/Clock_Ip_Cfg.o
  .debug_aranges
-                0x00000ea0       0x18 ./generate/src/OsIf_Cfg.o
+                0x00000f08       0x18 ./generate/src/IntCtrl_Ip_Cfg.o
  .debug_aranges
-                0x00000eb8       0x28 ./src/main.o
+                0x00000f20       0x18 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_aranges
+                0x00000f38       0x18 ./generate/src/OsIf_Cfg.o
+ .debug_aranges
+                0x00000f50       0x28 ./src/main.o
 
-.debug_ranges   0x00000000     0x12d0
+.debug_ranges   0x00000000     0x1330
  .debug_ranges  0x00000000       0x18 ./Project_Settings/Startup_Code/exceptions.o
  .debug_ranges  0x00000018       0x18 ./Project_Settings/Startup_Code/system.o
  .debug_ranges  0x00000030       0xc0 ./RTD/src/Clock_Ip.o
@@ -4568,18 +4748,20 @@ LOAD linker stubs
  .debug_ranges  0x00000750       0xd8 ./RTD/src/Clock_Ip_Specific.o
  .debug_ranges  0x00000828       0x70 ./RTD/src/Det.o
  .debug_ranges  0x00000898       0x38 ./RTD/src/Det_stub.o
- .debug_ranges  0x000008d0       0xd8 ./RTD/src/IntCtrl_Ip.o
- .debug_ranges  0x000009a8      0x458 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_ranges  0x00000e00       0x10 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_ranges  0x00000e10       0x30 ./RTD/src/OsIf_Timer.o
- .debug_ranges  0x00000e40       0x20 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_ranges  0x00000e60       0xc0 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_ranges  0x00000f20       0x40 ./RTD/src/SchM_Mcu.o
- .debug_ranges  0x00000f60      0x1d0 ./RTD/src/SchM_Port.o
- .debug_ranges  0x00001130      0x170 ./RTD/src/SchM_Uart.o
- .debug_ranges  0x000012a0       0x30 ./src/main.o
+ .debug_ranges  0x000008d0       0x48 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_ranges  0x00000918       0xd8 ./RTD/src/IntCtrl_Ip.o
+ .debug_ranges  0x000009f0      0x458 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_ranges  0x00000e48       0x10 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_ranges  0x00000e58       0x30 ./RTD/src/OsIf_Timer.o
+ .debug_ranges  0x00000e88       0x20 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_ranges  0x00000ea8       0xc0 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_ranges  0x00000f68       0x30 ./RTD/src/SchM_Dio.o
+ .debug_ranges  0x00000f98       0x40 ./RTD/src/SchM_Mcu.o
+ .debug_ranges  0x00000fd8      0x1d0 ./RTD/src/SchM_Port.o
+ .debug_ranges  0x000011a8      0x170 ./RTD/src/SchM_Uart.o
+ .debug_ranges  0x00001318       0x18 ./src/main.o
 
-.debug_macro    0x00000000    0x1be6c
+.debug_macro    0x00000000    0x1c687
  .debug_macro   0x00000000      0x13e ./Project_Settings/Startup_Code/exceptions.o
  .debug_macro   0x0000013e      0xa84 ./Project_Settings/Startup_Code/exceptions.o
  .debug_macro   0x00000bc2       0x22 ./Project_Settings/Startup_Code/exceptions.o
@@ -4716,92 +4898,103 @@ LOAD linker stubs
  .debug_macro   0x0001707f      0x2ec ./RTD/src/Det_stub.o
  .debug_macro   0x0001736b       0x34 ./RTD/src/Det_stub.o
  .debug_macro   0x0001739f       0x4c ./RTD/src/Det_stub.o
- .debug_macro   0x000173eb      0x3dc ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x000177c7       0x34 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x000177fb      0x533 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017d2e       0x58 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017d86       0x2e ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017db4       0x34 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017de8       0x50 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017e38       0x50 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017e88       0x34 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017ebc       0x34 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017ef0       0x50 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017f40       0x50 ./RTD/src/IntCtrl_Ip.o
- .debug_macro   0x00017f90      0x318 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x000182a8       0x64 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x0001830c       0x3a ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018346       0x4d ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018393       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x000183e3       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018433       0x2e ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018461       0x3a ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x0001849b       0x3a ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x000184d5       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018525       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018575       0x34 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x000185a9       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x000185f9       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018649       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x00018699       0x50 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_macro   0x000186e9      0x2d2 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_macro   0x000189bb       0x3a ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_macro   0x000189f5      0x14d ./RTD/src/OsIf_Interrupts.o
- .debug_macro   0x00018b42      0x12b ./RTD/src/OsIf_Software_Semaphore.o
- .debug_macro   0x00018c6d       0x2e ./RTD/src/OsIf_Software_Semaphore.o
- .debug_macro   0x00018c9b      0x21a ./RTD/src/OsIf_Timer.o
- .debug_macro   0x00018eb5       0x87 ./RTD/src/OsIf_Timer.o
- .debug_macro   0x00018f3c      0x1ad ./RTD/src/OsIf_Timer_System.o
- .debug_macro   0x000190e9       0x3a ./RTD/src/OsIf_Timer_System.o
- .debug_macro   0x00019123      0x17d ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_macro   0x000192a0       0x34 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_macro   0x000192d4       0x3a ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_macro   0x0001930e      0x29f ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x000195ad      0x28e ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x0001983b       0x52 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x0001988d       0x3a ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x000198c7       0x3a ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019901       0x50 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019951       0x50 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x000199a1       0x35 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x000199d6       0x50 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019a26       0x50 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019a76       0x12 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019a88       0x50 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019ad8       0x50 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019b28      0x1fe ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019d26       0x3a ./RTD/src/Port_Ci_Port_Ip.o
- .debug_macro   0x00019d60      0x21f ./RTD/src/SchM_Mcu.o
- .debug_macro   0x00019f7f       0x50 ./RTD/src/SchM_Mcu.o
- .debug_macro   0x00019fcf       0x50 ./RTD/src/SchM_Mcu.o
- .debug_macro   0x0001a01f      0x223 ./RTD/src/SchM_Port.o
- .debug_macro   0x0001a242      0x223 ./RTD/src/SchM_Uart.o
- .debug_macro   0x0001a465      0x174 ./board/Port_Ci_Port_Ip_Cfg.o
- .debug_macro   0x0001a5d9       0x16 ./board/Port_Ci_Port_Ip_Cfg.o
- .debug_macro   0x0001a5ef       0x67 ./board/Port_Ci_Port_Ip_Cfg.o
- .debug_macro   0x0001a656      0x37e ./generate/src/Clock_Ip_Cfg.o
- .debug_macro   0x0001a9d4      0x2ac ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_macro   0x0001ac80      0x25c ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .debug_macro   0x0001aedc       0x40 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .debug_macro   0x0001af1c      0x186 ./generate/src/OsIf_Cfg.o
- .debug_macro   0x0001b0a2      0x653 ./src/main.o
- .debug_macro   0x0001b6f5       0x58 ./src/main.o
- .debug_macro   0x0001b74d       0x18 ./src/main.o
- .debug_macro   0x0001b765       0x35 ./src/main.o
- .debug_macro   0x0001b79a       0x34 ./src/main.o
- .debug_macro   0x0001b7ce       0x16 ./src/main.o
- .debug_macro   0x0001b7e4       0x43 ./src/main.o
- .debug_macro   0x0001b827       0x34 ./src/main.o
- .debug_macro   0x0001b85b       0x10 ./src/main.o
- .debug_macro   0x0001b86b       0x52 ./src/main.o
- .debug_macro   0x0001b8bd      0x182 ./src/main.o
- .debug_macro   0x0001ba3f      0x356 ./src/main.o
- .debug_macro   0x0001bd95       0x10 ./src/main.o
- .debug_macro   0x0001bda5       0x35 ./src/main.o
- .debug_macro   0x0001bdda       0x3a ./src/main.o
- .debug_macro   0x0001be14       0x58 ./src/main.o
+ .debug_macro   0x000173eb      0x240 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x0001762b      0x118 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00017743       0x3a ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x0001777d       0x4d ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x000177ca       0x50 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x0001781a       0x50 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x0001786a       0x50 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x000178ba       0x50 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x0001790a       0x3a ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00017944       0x34 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_macro   0x00017978      0x3dc ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00017d54       0x34 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00017d88      0x533 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x000182bb       0x58 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00018313       0x2e ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00018341       0x34 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00018375       0x50 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x000183c5       0x50 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00018415       0x34 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00018449       0x50 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x00018499       0x50 ./RTD/src/IntCtrl_Ip.o
+ .debug_macro   0x000184e9      0x318 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018801       0x64 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018865       0x3a ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x0001889f       0x4d ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x000188ec       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x0001893c       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x0001898c       0x2e ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x000189ba       0x3a ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x000189f4       0x3a ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018a2e       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018a7e       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018ace       0x34 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018b02       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018b52       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018ba2       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018bf2       0x50 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_macro   0x00018c42      0x2d2 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_macro   0x00018f14       0x3a ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_macro   0x00018f4e      0x14d ./RTD/src/OsIf_Interrupts.o
+ .debug_macro   0x0001909b      0x12b ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_macro   0x000191c6       0x2e ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_macro   0x000191f4      0x21a ./RTD/src/OsIf_Timer.o
+ .debug_macro   0x0001940e       0x87 ./RTD/src/OsIf_Timer.o
+ .debug_macro   0x00019495      0x1ad ./RTD/src/OsIf_Timer_System.o
+ .debug_macro   0x00019642       0x3a ./RTD/src/OsIf_Timer_System.o
+ .debug_macro   0x0001967c      0x17d ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_macro   0x000197f9       0x34 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_macro   0x0001982d       0x3a ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_macro   0x00019867      0x29f ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019b06      0x28e ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019d94       0x52 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019de6       0x3a ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019e20       0x3a ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019e5a       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019eaa       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019efa       0x35 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019f2f       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019f7f       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019fcf       0x12 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x00019fe1       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x0001a031       0x50 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x0001a081      0x1fe ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x0001a27f       0x3a ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_macro   0x0001a2b9      0x21f ./RTD/src/SchM_Dio.o
+ .debug_macro   0x0001a4d8       0x50 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x0001a528       0x50 ./RTD/src/SchM_Dio.o
+ .debug_macro   0x0001a578      0x21f ./RTD/src/SchM_Mcu.o
+ .debug_macro   0x0001a797      0x223 ./RTD/src/SchM_Port.o
+ .debug_macro   0x0001a9ba      0x223 ./RTD/src/SchM_Uart.o
+ .debug_macro   0x0001abdd      0x174 ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_macro   0x0001ad51       0x16 ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_macro   0x0001ad67       0x67 ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_macro   0x0001adce      0x37e ./generate/src/Clock_Ip_Cfg.o
+ .debug_macro   0x0001b14c      0x2ac ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_macro   0x0001b3f8      0x25c ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_macro   0x0001b654       0x40 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_macro   0x0001b694      0x186 ./generate/src/OsIf_Cfg.o
+ .debug_macro   0x0001b81a      0x6b6 ./src/main.o
+ .debug_macro   0x0001bed0       0x58 ./src/main.o
+ .debug_macro   0x0001bf28       0x18 ./src/main.o
+ .debug_macro   0x0001bf40       0x35 ./src/main.o
+ .debug_macro   0x0001bf75       0x34 ./src/main.o
+ .debug_macro   0x0001bfa9       0x16 ./src/main.o
+ .debug_macro   0x0001bfbf       0x43 ./src/main.o
+ .debug_macro   0x0001c002       0x34 ./src/main.o
+ .debug_macro   0x0001c036       0x10 ./src/main.o
+ .debug_macro   0x0001c046       0x52 ./src/main.o
+ .debug_macro   0x0001c098      0x182 ./src/main.o
+ .debug_macro   0x0001c21a      0x356 ./src/main.o
+ .debug_macro   0x0001c570       0x10 ./src/main.o
+ .debug_macro   0x0001c580       0x35 ./src/main.o
+ .debug_macro   0x0001c5b5       0x3a ./src/main.o
+ .debug_macro   0x0001c5ef       0x58 ./src/main.o
+ .debug_macro   0x0001c647       0x40 ./src/main.o
 
-.debug_line     0x00000000    0x1630e
+.debug_line     0x00000000    0x17004
  .debug_line    0x00000000      0x624 ./Project_Settings/Startup_Code/exceptions.o
  .debug_line    0x00000624      0x7e6 ./Project_Settings/Startup_Code/nvic.o
  .debug_line    0x00000e0a      0x40e ./Project_Settings/Startup_Code/startup.o
@@ -4824,26 +5017,28 @@ LOAD linker stubs
  .debug_line    0x00009579      0xf8a ./RTD/src/Clock_Ip_Specific.o
  .debug_line    0x0000a503      0xaf9 ./RTD/src/Det.o
  .debug_line    0x0000affc      0x720 ./RTD/src/Det_stub.o
- .debug_line    0x0000b71c      0xb97 ./RTD/src/IntCtrl_Ip.o
- .debug_line    0x0000c2b3     0x20d4 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_line    0x0000e387      0x628 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_line    0x0000e9af      0x4df ./RTD/src/OsIf_Interrupts.o
- .debug_line    0x0000ee8e      0x43b ./RTD/src/OsIf_Software_Semaphore.o
- .debug_line    0x0000f2c9      0x59c ./RTD/src/OsIf_Timer.o
- .debug_line    0x0000f865      0x54a ./RTD/src/OsIf_Timer_System.o
- .debug_line    0x0000fdaf      0x509 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_line    0x000102b8      0xb46 ./RTD/src/Port_Ci_Port_Ip.o
- .debug_line    0x00010dfe      0x6f4 ./RTD/src/SchM_Mcu.o
- .debug_line    0x000114f2     0x1489 ./RTD/src/SchM_Port.o
- .debug_line    0x0001297b     0x1147 ./RTD/src/SchM_Uart.o
- .debug_line    0x00013ac2      0x467 ./board/Port_Ci_Port_Ip_Cfg.o
- .debug_line    0x00013f29      0x5bc ./generate/src/Clock_Ip_Cfg.o
- .debug_line    0x000144e5      0x6d4 ./generate/src/IntCtrl_Ip_Cfg.o
- .debug_line    0x00014bb9      0x5e4 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
- .debug_line    0x0001519d      0x4fe ./generate/src/OsIf_Cfg.o
- .debug_line    0x0001569b      0xc73 ./src/main.o
+ .debug_line    0x0000b71c      0x61e ./RTD/src/Gpio_Dio_Ip.o
+ .debug_line    0x0000bd3a      0xb97 ./RTD/src/IntCtrl_Ip.o
+ .debug_line    0x0000c8d1     0x20d4 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_line    0x0000e9a5      0x628 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_line    0x0000efcd      0x4df ./RTD/src/OsIf_Interrupts.o
+ .debug_line    0x0000f4ac      0x43b ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_line    0x0000f8e7      0x59c ./RTD/src/OsIf_Timer.o
+ .debug_line    0x0000fe83      0x54a ./RTD/src/OsIf_Timer_System.o
+ .debug_line    0x000103cd      0x509 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_line    0x000108d6      0xb46 ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_line    0x0001141c      0x669 ./RTD/src/SchM_Dio.o
+ .debug_line    0x00011a85      0x6f4 ./RTD/src/SchM_Mcu.o
+ .debug_line    0x00012179     0x1489 ./RTD/src/SchM_Port.o
+ .debug_line    0x00013602     0x1147 ./RTD/src/SchM_Uart.o
+ .debug_line    0x00014749      0x467 ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_line    0x00014bb0      0x5bc ./generate/src/Clock_Ip_Cfg.o
+ .debug_line    0x0001516c      0x6d4 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_line    0x00015840      0x5e4 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_line    0x00015e24      0x4fe ./generate/src/OsIf_Cfg.o
+ .debug_line    0x00016322      0xce2 ./src/main.o
 
-.debug_str      0x00000000    0x8158a
+.debug_str      0x00000000    0x81fe0
  .debug_str     0x00000000     0x7e85 ./Project_Settings/Startup_Code/exceptions.o
                                0x8074 (size before relaxing)
  .debug_str     0x00007e85    0x6369b ./Project_Settings/Startup_Code/nvic.o
@@ -4888,44 +5083,48 @@ LOAD linker stubs
                                0x9289 (size before relaxing)
  .debug_str     0x00074dd4      0x281 ./RTD/src/Det_stub.o
                                0x915f (size before relaxing)
- .debug_str     0x00075055     0x19b0 ./RTD/src/IntCtrl_Ip.o
+ .debug_str     0x00075055      0x9c2 ./RTD/src/Gpio_Dio_Ip.o
+                               0x9290 (size before relaxing)
+ .debug_str     0x00075a17     0x18a8 ./RTD/src/IntCtrl_Ip.o
                               0x6cfd5 (size before relaxing)
- .debug_str     0x00076a05     0x2348 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_str     0x000772bf     0x2348 ./RTD/src/Lpuart_Uart_Ip.o
                               0x1018c (size before relaxing)
- .debug_str     0x00078d4d      0x29e ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_str     0x00079607      0x29e ./RTD/src/Lpuart_Uart_Ip_Irq.o
                                0xebd4 (size before relaxing)
- .debug_str     0x00078feb       0x30 ./RTD/src/OsIf_Interrupts.o
+ .debug_str     0x000798a5       0x30 ./RTD/src/OsIf_Interrupts.o
                                0x7b25 (size before relaxing)
- .debug_str     0x0007901b      0x2f2 ./RTD/src/OsIf_Software_Semaphore.o
+ .debug_str     0x000798d5      0x2f2 ./RTD/src/OsIf_Software_Semaphore.o
                                0x7164 (size before relaxing)
- .debug_str     0x0007930d      0x45c ./RTD/src/OsIf_Timer.o
+ .debug_str     0x00079bc7      0x45c ./RTD/src/OsIf_Timer.o
                                0x883d (size before relaxing)
- .debug_str     0x00079769      0x14c ./RTD/src/OsIf_Timer_System.o
+ .debug_str     0x0007a023      0x14c ./RTD/src/OsIf_Timer_System.o
                                0x8726 (size before relaxing)
- .debug_str     0x000798b5      0x674 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_str     0x0007a16f      0x674 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
                                0x76ec (size before relaxing)
- .debug_str     0x00079f29     0x298b ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_str     0x0007a7e3     0x2943 ./RTD/src/Port_Ci_Port_Ip.o
                                0xfe67 (size before relaxing)
- .debug_str     0x0007c8b4      0x3c0 ./RTD/src/SchM_Mcu.o
+ .debug_str     0x0007d126      0x2f0 ./RTD/src/SchM_Dio.o
+                               0x8877 (size before relaxing)
+ .debug_str     0x0007d416      0x28c ./RTD/src/SchM_Mcu.o
                                0x88fe (size before relaxing)
- .debug_str     0x0007cc74      0xdb6 ./RTD/src/SchM_Port.o
+ .debug_str     0x0007d6a2      0xdb6 ./RTD/src/SchM_Port.o
                                0x96e4 (size before relaxing)
- .debug_str     0x0007da2a      0xb4f ./RTD/src/SchM_Uart.o
+ .debug_str     0x0007e458      0xb4f ./RTD/src/SchM_Uart.o
                                0x9396 (size before relaxing)
- .debug_str     0x0007e579      0x191 ./board/Port_Ci_Port_Ip_Cfg.o
+ .debug_str     0x0007efa7      0x191 ./board/Port_Ci_Port_Ip_Cfg.o
                                0xbf02 (size before relaxing)
- .debug_str     0x0007e70a      0x138 ./generate/src/Clock_Ip_Cfg.o
+ .debug_str     0x0007f138      0x138 ./generate/src/Clock_Ip_Cfg.o
                               0x16273 (size before relaxing)
- .debug_str     0x0007e842      0x1b0 ./generate/src/IntCtrl_Ip_Cfg.o
+ .debug_str     0x0007f270      0x1b0 ./generate/src/IntCtrl_Ip_Cfg.o
                               0x6b049 (size before relaxing)
- .debug_str     0x0007e9f2      0x197 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
+ .debug_str     0x0007f420      0x197 ./generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o
                                0xeeef (size before relaxing)
- .debug_str     0x0007eb89      0x102 ./generate/src/OsIf_Cfg.o
+ .debug_str     0x0007f5b7      0x102 ./generate/src/OsIf_Cfg.o
                                0x8437 (size before relaxing)
- .debug_str     0x0007ec8b     0x28ff ./src/main.o
-                              0x74900 (size before relaxing)
+ .debug_str     0x0007f6b9     0x2927 ./src/main.o
+                              0x74edc (size before relaxing)
 
-.debug_frame    0x00000000     0x227c
+.debug_frame    0x00000000     0x23b8
  .debug_frame   0x00000000       0xb0 ./Project_Settings/Startup_Code/exceptions.o
  .debug_frame   0x000000b0       0x50 ./Project_Settings/Startup_Code/nvic.o
  .debug_frame   0x00000100       0x30 ./Project_Settings/Startup_Code/startup.o
@@ -4945,18 +5144,20 @@ LOAD linker stubs
  .debug_frame   0x00000e3c      0x114 ./RTD/src/Clock_Ip_Specific.o
  .debug_frame   0x00000f50      0x168 ./RTD/src/Det.o
  .debug_frame   0x000010b8       0xc4 ./RTD/src/Det_stub.o
- .debug_frame   0x0000117c      0x1c0 ./RTD/src/IntCtrl_Ip.o
- .debug_frame   0x0000133c      0x2c4 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_frame   0x00001600       0x28 ./RTD/src/Lpuart_Uart_Ip_Irq.o
- .debug_frame   0x00001628       0x60 ./RTD/src/OsIf_Timer.o
- .debug_frame   0x00001688       0x40 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_frame   0x000016c8       0xfc ./RTD/src/Port_Ci_Port_Ip.o
- .debug_frame   0x000017c4       0xb0 ./RTD/src/SchM_Mcu.o
- .debug_frame   0x00001874      0x560 ./RTD/src/SchM_Port.o
- .debug_frame   0x00001dd4      0x440 ./RTD/src/SchM_Uart.o
- .debug_frame   0x00002214       0x68 ./src/main.o
+ .debug_frame   0x0000117c       0xa4 ./RTD/src/Gpio_Dio_Ip.o
+ .debug_frame   0x00001220      0x1c0 ./RTD/src/IntCtrl_Ip.o
+ .debug_frame   0x000013e0      0x2c4 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_frame   0x000016a4       0x28 ./RTD/src/Lpuart_Uart_Ip_Irq.o
+ .debug_frame   0x000016cc       0x60 ./RTD/src/OsIf_Timer.o
+ .debug_frame   0x0000172c       0x40 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_frame   0x0000176c       0xfc ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_frame   0x00001868       0x80 ./RTD/src/SchM_Dio.o
+ .debug_frame   0x000018e8       0xb0 ./RTD/src/SchM_Mcu.o
+ .debug_frame   0x00001998      0x560 ./RTD/src/SchM_Port.o
+ .debug_frame   0x00001ef8      0x440 ./RTD/src/SchM_Uart.o
+ .debug_frame   0x00002338       0x80 ./src/main.o
 
-.debug_loc      0x00000000     0x8b5f
+.debug_loc      0x00000000     0x8db8
  .debug_loc     0x00000000       0xb9 ./Project_Settings/Startup_Code/nvic.o
  .debug_loc     0x000000b9      0x159 ./Project_Settings/Startup_Code/startup.o
  .debug_loc     0x00000212       0x2c ./Project_Settings/Startup_Code/system.o
@@ -4971,12 +5172,14 @@ LOAD linker stubs
  .debug_loc     0x000025b6      0x904 ./RTD/src/Clock_Ip_Specific.o
  .debug_loc     0x00002eba      0xc40 ./RTD/src/Det.o
  .debug_loc     0x00003afa      0x3f0 ./RTD/src/Det_stub.o
- .debug_loc     0x00003eea      0x4ed ./RTD/src/IntCtrl_Ip.o
- .debug_loc     0x000043d7     0x2a11 ./RTD/src/Lpuart_Uart_Ip.o
- .debug_loc     0x00006de8       0x99 ./RTD/src/OsIf_Timer.o
- .debug_loc     0x00006e81       0x68 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
- .debug_loc     0x00006ee9      0x90c ./RTD/src/Port_Ci_Port_Ip.o
- .debug_loc     0x000077f5      0x111 ./RTD/src/SchM_Mcu.o
- .debug_loc     0x00007906      0x945 ./RTD/src/SchM_Port.o
- .debug_loc     0x0000824b      0x74d ./RTD/src/SchM_Uart.o
- .debug_loc     0x00008998      0x1c7 ./src/main.o
+ .debug_loc     0x00003eea      0x19c ./RTD/src/Gpio_Dio_Ip.o
+ .debug_loc     0x00004086      0x4ed ./RTD/src/IntCtrl_Ip.o
+ .debug_loc     0x00004573     0x2a11 ./RTD/src/Lpuart_Uart_Ip.o
+ .debug_loc     0x00006f84       0x99 ./RTD/src/OsIf_Timer.o
+ .debug_loc     0x0000701d       0x68 ./RTD/src/OsIf_Timer_System_Internal_Systick.o
+ .debug_loc     0x00007085      0x90c ./RTD/src/Port_Ci_Port_Ip.o
+ .debug_loc     0x00007991       0xbd ./RTD/src/SchM_Dio.o
+ .debug_loc     0x00007a4e      0x111 ./RTD/src/SchM_Mcu.o
+ .debug_loc     0x00007b5f      0x945 ./RTD/src/SchM_Port.o
+ .debug_loc     0x000084a4      0x74d ./RTD/src/SchM_Uart.o
+ .debug_loc     0x00008bf1      0x1c7 ./src/main.o

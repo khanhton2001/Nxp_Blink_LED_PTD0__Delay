@@ -36,8 +36,8 @@
 #include "Clock_Ip.h"
 #include "IntCtrl_Ip.h"
 #include "Port_Ci_Port_Ip.h"
-
-
+#include "Port_Ci_Port_Ip_Cfg.h"
+#include "Gpio_Dio_Ip.h"
 
 volatile int exit_code = 0;
 /* User includes */
@@ -159,11 +159,20 @@ boolean Send_Data(Receiver_Module_Type receiver, const uint8* pBuffer, uint32 le
  * - startup asm routine
  * - main()
 */
+
+#define LED_PORT	IP_PTD
+#define LED_PIN		0U
+
+
+void delay(volatile int cycles)
+{
+	while(cycles--) ;
+}
 int main(void)
 {
     /* Write your code here */
 	volatile boolean isSendMsg1Success = FALSE;
-	    volatile boolean isSendMsg2Success = FALSE;
+	volatile boolean isSendMsg2Success = FALSE;
 
 
 
@@ -206,8 +215,16 @@ int main(void)
     	        10000);   // timeout us
 
 
+    	Gpio_Dio_Ip_WritePin(LED_PORT, LED_PIN, 1U);
+    	delay(720000);
+    	Gpio_Dio_Ip_WritePin(LED_PORT, LED_PIN, 0U);
+    	delay(720000);
 
-    	 for(volatile uint32 i = 0; i < 800000; i++); // delay
+
+
+
+
+    	 for(volatile uint32 i = 0; i < 8000000; i++); // delay
 
 
 

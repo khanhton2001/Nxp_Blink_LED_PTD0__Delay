@@ -30,6 +30,8 @@ processor: S32K144
 package_id: S32K144_LQFP100
 mcu_data: PlatformSDK_S32K1_S32M24
 processor_version: 0.0.0
+pin_labels:
+- {pin_num: '4', pin_signal: PTD0, label: LED}
  * BE CAREFUL MODIFYING THIS COMMENT - IT IS YAML SETTINGS FOR TOOLS ***********
  */
 /* clang-format on */
@@ -122,6 +124,7 @@ PortContainer_0_BOARD_InitPeripherals:
   - {pin_num: '79', peripheral: PORTA, signal: 'port, 0', pin_signal: PTA0, direction: OUTPUT}
   - {pin_num: '54', peripheral: LPUART0, signal: lpuart0_rx, pin_signal: PTB0, direction: INPUT}
   - {pin_num: '29', peripheral: LPUART0, signal: lpuart0_tx, pin_signal: PTC3, direction: OUTPUT}
+  - {pin_num: '4', peripheral: PORTD, signal: 'port, 0', pin_signal: PTD0, direction: OUTPUT}
  * BE CAREFUL MODIFYING THIS COMMENT - IT IS YAML SETTINGS FOR TOOLS ***********
  */
 /* clang-format on */
@@ -165,6 +168,19 @@ Port_Ci_Port_Ip_PinSettingsConfig g_pin_mux_InitConfigArr_PortContainer_0_BOARD_
         .mux             = PORT_MUX_ALT4,
         .lockRegister    = PORT_LOCK_REGISTER_DISABLED,
         .digitalFilter   = (boolean)FALSE,
+    },
+    {
+        .portBase        = IP_PORTD,
+        .gpioBase        = IP_PTD,
+        .pinPortIdx      = 0U,
+        .pullConfig      = PORT_INTERNAL_PULL_NOT_ENABLED,
+        .driveStrength   = PORT_DRIVE_STRENGTH_LOW,
+        .passiveFilter   = (boolean)FALSE,
+        .mux             = PORT_MUX_AS_GPIO,
+        .lockRegister    = PORT_LOCK_REGISTER_DISABLED,
+        .direction       = PORT_CI_PORT_PIN_OUT,
+        .digitalFilter   = (boolean)FALSE,
+        .initValue       = 0U,
     },
 };
 

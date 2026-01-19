@@ -91,7 +91,9 @@ src/main.o: ../src/main.c \
  ../RTD/include/Port_Ci_Port_Ip_Types.h \
  C\:/Users/Admin/workspaceS32DS.3.6.3/BLANK_UART_S32K144_TEST_1512026/generate/include/Port_Ci_Port_Ip_Defines.h \
  C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Port_MemMap.h \
- ../RTD/include/Port_Ci_Port_Ip_Types.h
+ ../RTD/include/Port_Ci_Port_Ip_Types.h ../RTD/include/Gpio_Dio_Ip.h \
+ C\:/Users/Admin/workspaceS32DS.3.6.3/BLANK_UART_S32K144_TEST_1512026/generate/include/Gpio_Dio_Ip_Cfg.h \
+ C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Dio_MemMap.h
 C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Mcal.h:
 C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Compiler.h:
 C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Compiler_Cfg.h:
@@ -188,3 +190,6 @@ C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2
 C\:/Users/Admin/workspaceS32DS.3.6.3/BLANK_UART_S32K144_TEST_1512026/generate/include/Port_Ci_Port_Ip_Defines.h:
 C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Port_MemMap.h:
 ../RTD/include/Port_Ci_Port_Ip_Types.h:
+../RTD/include/Gpio_Dio_Ip.h:
+C\:/Users/Admin/workspaceS32DS.3.6.3/BLANK_UART_S32K144_TEST_1512026/generate/include/Gpio_Dio_Ip_Cfg.h:
+C\:/nxp/S32DS.3.6.3/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Dio_MemMap.h:
